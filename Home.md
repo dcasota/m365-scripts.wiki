@@ -31,3 +31,9 @@ Eligible for Microsoft Teams Exploratory license and Microsoft Power Automate fr
 
 ![allCompanyteams](https://user-images.githubusercontent.com/14890243/171365178-e06e25f5-8bbe-4320-b19f-92b2d4f122fc.png)
 
+  On the role assignments pgae, there are 70 Azure AD built-in roles and 13 Exchange roles listed. [Azure AD role template](https://github.com/dcasota/m365-scripts/files/8814405/azureaddirectoryroletemplate.txt) holds 89 roles.
+
+  On the Resources page, the sites-page lists all sites with its external sharing setting.
+  On the Resources page, the sub-page rooms&equipment obviously is empty. 'Add resource' allows to add a Room or Equipment as resource type.
+  
+
