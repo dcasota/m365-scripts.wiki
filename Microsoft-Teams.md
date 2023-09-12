@@ -70,5 +70,9 @@ dcasota@danielcasota.onmicrosoft.com AzureCloud  xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxx
 ```
 
 
+The module actually includes 533 commands.
 
+```
+get-command -module MicrosoftTeams
+```
 
