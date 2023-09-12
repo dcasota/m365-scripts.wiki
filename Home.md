@@ -36,5 +36,39 @@ Eligible for Microsoft Teams Exploratory license and Microsoft Power Automate fr
 
   On the Resources page, the sites-page lists all sites with its external sharing setting.
   On the Resources page, the sub-page rooms&equipment obviously is empty. 'Add resource' allows to add a Room or Equipment as resource type.
-  
+
+Powershell with MicrosoftTeams
+--
+Microsoft offers a powershell module for MicrosoftTeams administration.
+
+You can find the module on the powershellgallery.
+```
+find-module -name MicrosoftTeams
+
+Version    Name                                Repository           Description                                         -------    ----                                ----------           -----------                                         
+5.5.0      MicrosoftTeams                      PSGallery            Microsoft Teams cmdlets module for Windows Power... 
+```
+
+Install the module.
+```
+install-module -name MicrosoftTeams
+```
+
+In the lab environment, I do bypass the executionpolicy to import the module.
+```
+set-executionpolicy -policy bypass
+import-module MicrosoftTeams
+```
+
+`connect-microsoftteams` opens the interactive login windows.
+```
+connect-microsoftteams
+
+Account                              Environment Tenant                               TenantId
+-------                              ----------- ------                               --------
+dcasota@danielcasota.onmicrosoft.com AzureCloud  xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx xxxxxxxx-xxxx-xxxx-xxxx-xxxxx...
+```
+
+
+
 
