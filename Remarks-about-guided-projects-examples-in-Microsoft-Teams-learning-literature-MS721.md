@@ -155,3 +155,14 @@ Identity                             : MTR-US-Seattle 24 3 35
 IsValid                              : True
 ObjectState                          : Changed
 ```
+
+Powershell modules
+-
+Here the most frequently used powershell modules.
+
+- Az
+- MicrosoftTeams
+- ExchangeOnlineManagement
+- pnp.Powershell
+
+
