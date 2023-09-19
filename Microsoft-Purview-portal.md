@@ -21,6 +21,37 @@ There are quite a few management and privacy controls.
 
 Admin portals
 -
+
+Developer portal<br></br>
+https://developer.microsoft.com/en-us/microsoft-365/profile<br></br>
+
+M365 admin center<br></br>
+https://admin.microsoft.com/<br></br>
+
+Sharepoint admin<br></br>
+https://[yoursite]-admin.sharepoint.com<br></br>
+
+Admin teams center<br></br>
+https://admin.teams.microsoft.com/<br></br>
+
+Microsoft Teams Rooms Pro<br></br>
+https://portal.rooms.microsoft.com<br></br>
+
+Azure Portal<br></br>
+https://portal.azure.com/<br></br>
+
+Exchange admin center<br></br>
+https://admin.exchange.microsoft.com/<br></br>
+
+Compliance admin center<br></br>
+https://compliance.microsoft.com/<br></br>
+
+Microsoft Bitdefender portal<br></br>
+https://security.microsoft.com/<br></br>
+
+
+Useful links
+-
 See https://craigwilson.blog/m365-url-list/
 
 Personal useful user links<br></br>
