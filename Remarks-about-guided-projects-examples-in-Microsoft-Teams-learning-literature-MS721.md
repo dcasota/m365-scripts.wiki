@@ -164,5 +164,99 @@ Here the most frequently used powershell modules.
 - MicrosoftTeams
 - ExchangeOnlineManagement
 - pnp.Powershell
+- all Microsoft.Graph.* modules
+  see https://learn.microsoft.com/de-de/graph/api/team-post?view=graph-rest-1.0&tabs=powershell
 
+```
+PS C:\Users\dcaso> find-module Microsoft.Graph.*
+
+Version    Name                                Repository           Description
+-------    ----                                ----------           -----------
+2.6.0      Microsoft.Graph.Authentication      PSGallery            Microsoft Graph PowerShell Authentication Module.
+6.1907.1.0 Microsoft.Graph.Intune              PSGallery            PowerShell SDK for Microsoft Intune Graph API
+2.6.0      Microsoft.Graph.Groups              PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Teams               PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Users               PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Planner             PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Identity.Directo... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Applications        PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Identity.SignIns    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DeviceManagement    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Users.Actions       PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Devices.Corporat... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DeviceManagement... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Identity.Governance PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Sites               PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.People              PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Mail                PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Security            PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Bookings            PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Notes               PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.CrossDeviceExper... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.SchemaExtensions    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Files               PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Education           PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Users.Functions     PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.CloudCommunications PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.PersonalContacts    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Reports             PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Compliance          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DeviceManagement... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Calendar            PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DeviceManagement... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DirectoryObjects    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Search              PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.ChangeNotifications PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Devices.CloudPrint  PSGallery            Microsoft Graph PowerShell Cmdlets
+1.28.0     Microsoft.Graph.DeviceManagement... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Devices.ServiceA... PSGallery            Microsoft Graph PowerShell Cmdlets
+1.28.0     Microsoft.Graph.Financials          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.SchemaExten... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Notes          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Compliance     PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.CrossDevice... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Identity.Pa... PSGallery            Microsoft Graph PowerShell Cmdlets
+1.5.4      Microsoft.Graph.PlusPlus            PSGallery            Module to work the Microsoft Graph API using bot...
+1.0.0      Microsoft.Graph.Migration.Tool      PSGallery            Microsoft Graph PowerShell Migration Advisor Module
+1.28.0     Microsoft.Graph.WindowsUpdates      PSGallery            Microsoft Graph PowerShell Cmdlets
+1.28.0     Microsoft.Graph.ManagedTenants      PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.DeviceManagement... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Identity.Partner    PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Identity.Di... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DeviceManag... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DeviceManag... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Devices.Cor... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Users          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Identity.Go... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Identity.Si... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Teams          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DeviceManag... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DirectoryOb... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Groups         PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DeviceManag... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Reports        PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Applications   PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Devices.Ser... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.DeviceManag... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta                PSGallery            Microsoft Graph PowerShell module
+2.6.0      Microsoft.Graph.Beta.Financials     PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Users.Funct... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Sites          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Bookings       PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Education      PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Devices.Clo... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Planner        PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.ManagedTenants PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Calendar       PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Search         PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.CloudCommun... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.ChangeNotif... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Mail           PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Files          PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.People         PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Users.Actions  PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.PersonalCon... PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.WindowsUpdates PSGallery            Microsoft Graph PowerShell Cmdlets
+2.6.0      Microsoft.Graph.Beta.Security       PSGallery            Microsoft Graph PowerShell Cmdlets
+```
 
