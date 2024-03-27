@@ -24,6 +24,10 @@ curl -O https://statics.teams.cdn.office.net/production-windows-x64/enterprise/w
 .\teamsbootstrapper.exe -p -o $HOME\Downloads\MSTeams-x64.msix
 ```
 
+Useful weblinks:
+- https://learn.microsoft.com/en-us/microsoftteams/new-teams-desktop-admin
+- https://learn.microsoft.com/en-us/microsoftteams/new-teams-known-issues
+
 Create a MS teams team
 --  
   Assuming that your sharepoint site is up and running, now create a MS Teams team.  
