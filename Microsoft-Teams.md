@@ -12,6 +12,18 @@ Lab-Environment
       ```https://<tenant>-admin.onmicrosoft.com```  
 - To run M365 scripts, I use [VMware Photon OS in a Microsoft Azure virtual machine Standard_B1ms](https://github.com/dcasota/photonos-scripts/wiki/Manage-Microsoft-365-and-SharePoint-Framework-projects-on-Photon-OS).
 
+Install the new MS teams client app
+--
+March 27th 2024
+The recipe to install the new Teams client automatically is described in https://learn.microsoft.com/en-us/microsoftteams/new-teams-vdi-requirements-deploy.
+
+```
+cd $HOME\Downloads
+curl -O https://statics.teams.cdn.office.net/production-teamsprovision/lkg/teamsbootstrapper.exe
+curl -O https://statics.teams.cdn.office.net/production-windows-x64/enterprise/webview2/lkg/MSTeams-x64.msix
+.\teamsbootstrapper.exe -p -o $HOME\Downloads\MSTeams-x64.msix
+```
+
 Create a MS teams team
 --  
   Assuming that your sharepoint site is up and running, now create a MS Teams team.  
