@@ -26,6 +26,9 @@ https://admin.teams.microsoft.com/<br></br>
 Microsoft Teams Rooms Pro<br></br>
 https://portal.rooms.microsoft.com<br></br>
 
+Microsoft Purview<br></br>
+https://purview.microsoft.com/<br></br>
+
 Compliance admin center<br></br>
 https://compliance.microsoft.com/<br></br>
 
