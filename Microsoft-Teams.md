@@ -19,8 +19,8 @@ The recipe to install the new Teams client automatically is described in https:/
 
 ```
 cd $HOME\Downloads
-curl -O https://statics.teams.cdn.office.net/production-teamsprovision/lkg/teamsbootstrapper.exe
-curl -O https://statics.teams.cdn.office.net/production-windows-x64/enterprise/webview2/lkg/MSTeams-x64.msix
+curl -O -Url https://statics.teams.cdn.office.net/production-teamsprovision/lkg/teamsbootstrapper.exe
+curl -O -Url https://statics.teams.cdn.office.net/production-windows-x64/enterprise/webview2/lkg/MSTeams-x64.msix
 .\teamsbootstrapper.exe -p -o $HOME\Downloads\MSTeams-x64.msix
 ```
 
