@@ -23,7 +23,7 @@ Microsoft Purview Client
 
 Google Chrome:
 - https://chromewebstore.google.com/detail/microsoft-purview-erweite/echcggldkblhodogklpincgchnpgcdco?pli=1
-- https://learn.microsoft.com/en-us/purview/dlp-chrome-get-started?source=recommendations
+  https://learn.microsoft.com/en-us/purview/dlp-chrome-get-started?source=recommendations
 
 Firefox:
 - https://learn.microsoft.com/en-us/purview/dlp-firefox-extension-get-started
@@ -33,6 +33,11 @@ Power BI:
 
 Symantec:
 - https://learn.microsoft.com/en-us/purview/dlp-migration-assistant-for-symantec-get-started
+
+Scenario: Protecting your organization’s Source Code and Product Development Files with Purview Data Loss Prevention
+- 
+
+See https://microsoft.github.io/ComplianceCxE/playbooks/sourceCodePlaybook/
 
 
 Impressions Purview Portal
