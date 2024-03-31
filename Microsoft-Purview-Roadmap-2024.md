@@ -1,7 +1,6 @@
+Microsoft is quite active to make new Purview functions available for preview. here a [roadmap extract](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Syntex%2CMicrosoft%20Purview%20compliance%20portal%2CPreview%2CGeneral%20Availability#owRoadmapMainContent) to get an idea of projects in 2024.
 
-Roadmap
--
-Microsoft is quite active to make new functions available for preview. here a roadmap extract to get an idea of projects in 2024.
+
 ![image](https://github.com/dcasota/m365-scripts/assets/14890243/918c52d8-af91-4f87-9bef-70260df3ccd6)
 ![image](https://github.com/dcasota/m365-scripts/assets/14890243/aca7eb91-4db1-4256-8a4e-76cea6c18a0e)
 ![image](https://github.com/dcasota/m365-scripts/assets/14890243/d53221c7-2988-48ef-9fe0-70541cedf11f)
