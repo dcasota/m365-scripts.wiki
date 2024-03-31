@@ -20,6 +20,9 @@ https://config.office.com/<br></br>
 Exchange admin center<br></br>
 https://admin.exchange.microsoft.com/<br></br>
 
+Exchange admin center (alt)<br></br>
+https://outlook.office365.com/ecp/<br></br>
+
 Sharepoint admin<br></br>
 https://[yoursite]-admin.sharepoint.com<br></br>
 
