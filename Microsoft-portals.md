@@ -38,6 +38,9 @@ https://compliance.microsoft.com/<br></br>
 Microsoft Bitdefender portal<br></br>
 https://security.microsoft.com/<br></br>
 
+Microsoft Defender for Cloud Apps<br></br>
+https://portal.cloudappsecurity.com/<br></br>
+
 Microsoft Intune portal<br></br>
 https://intune.microsoft.com/<br></br>
 
