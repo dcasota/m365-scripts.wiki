@@ -24,7 +24,10 @@ Impressions Purview Portal
 
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/28c6f509-b06d-4874-8092-0116a3ffd84f" alt="image" width="1000">  
 <br></br>
+Information Protection, Insider Risk Management and Audit are redirected pages from compliance.microsoft.com.
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/72af6c03-81df-48b4-837d-43a594f19b12" alt="image" width="1000">  
+<br></br>
+<img src="https://github.com/dcasota/m365-scripts/assets/14890243/055d9270-180f-4bd6-9d8b-288c2595f3d6" alt="image" width="1000">  
 <br></br>
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/f3b87a6b-e2e7-4eb4-a000-f71a21e35342" alt="image" width="1000">  
 
@@ -32,8 +35,6 @@ Impressions Compliance Portal
 -
 
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/ab73b512-050e-4597-be30-37f5daaf72b4" alt="image" width="1000">  
-
-
 
 
 There are quite a few management and privacy controls.
