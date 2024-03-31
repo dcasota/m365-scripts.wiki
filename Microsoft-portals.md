@@ -8,11 +8,14 @@ https://developer.microsoft.com/en-us/microsoft-365/profile<br></br>
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
+Entra admin center<br></br>
+https://entra.microsoft.com/<br></br>
+
 M365 admin center<br></br>
 https://admin.microsoft.com/<br></br>
 
-Entra admin center<br></br>
-https://entra.microsoft.com/<br></br>
+Microsoft 365 Apps Admin Center<br></br>
+https://config.office.com/<br></br>
 
 Exchange admin center<br></br>
 https://admin.exchange.microsoft.com/<br></br>
