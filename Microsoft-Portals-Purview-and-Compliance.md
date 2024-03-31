@@ -16,7 +16,23 @@ Roadmap: https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft
 Microsoft Purview Customer Experience engineering (CxE): https://microsoft.github.io/ComplianceCxE/playbooks/AIP2MIP/CompareAIP2MIP/
 
 
+Microsoft Purview Client
+- 
 
+(Microsoft Edge: https://learn.microsoft.com/en-us/answers/questions/1183333/microsoft-purview-extension-for-edge)
+
+Google Chrome:
+- https://chromewebstore.google.com/detail/microsoft-purview-erweite/echcggldkblhodogklpincgchnpgcdco?pli=1
+- https://learn.microsoft.com/en-us/purview/dlp-chrome-get-started?source=recommendations
+
+Firefox:
+- https://learn.microsoft.com/en-us/purview/dlp-firefox-extension-get-started
+
+Power BI:
+- https://learn.microsoft.com/en-us/purview/dlp-powerbi-get-started
+
+Symantec:
+- https://learn.microsoft.com/en-us/purview/dlp-migration-assistant-for-symantec-get-started
 
 
 Impressions Purview Portal
