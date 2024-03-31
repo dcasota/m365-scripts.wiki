@@ -47,6 +47,17 @@ There are quite a few management and privacy controls.
 <br></br>
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/02f43cef-3781-4347-beaf-267d555e8bbf" alt="image" width="200">  
 
+Data Loss prevention insights
+-
+The data loss prevention modules allows predefined and custom policies in 5 areas:
+1. Exchange email
+2. Sharepoint sites
+3. Onedrive accounts
+4. Teams chat and channel messages
+5. Devices
+
+![image](https://github.com/dcasota/m365-scripts/assets/14890243/262f9ce6-2b37-44a1-aaec-37d2faea1bf5)
+
 
 Configure Unified Labeling Scanner
 - 
