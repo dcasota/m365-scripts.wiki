@@ -49,14 +49,18 @@ There are quite a few management and privacy controls.
 
 Data Loss prevention insights
 -
-The data loss prevention modules allows predefined and custom policies in 5 areas:
+The data loss prevention modules allows predefined and custom policies in 8 areas:
 1. Exchange email
 2. Sharepoint sites
 3. Onedrive accounts
 4. Teams chat and channel messages
 5. Devices
+6. Microsoft Defender for Cloud Apps
+7. On-premises repositories
+8. Power BI
 
 ![image](https://github.com/dcasota/m365-scripts/assets/14890243/262f9ce6-2b37-44a1-aaec-37d2faea1bf5)
+![image](https://github.com/dcasota/m365-scripts/assets/14890243/862aebca-d9ff-4600-8305-a40f1cd3e117)
 
 
 Configure Unified Labeling Scanner
