@@ -65,11 +65,8 @@ MFA Personal User setup Page<br></br>
 https://aka.ms/mfasetup<br></br>
 https://account.activedirectory.windowsazure.com/proofup.aspx?proofup=1<br></br>
 
-Administration Portal Links<br></br>
-Microsoft 365 Administration<br></br>
-https://admin.microsoft.com/<br></br>
-Azure Administration<br></br>
-https://portal.azure.com/<br></br>
+Decomissioned Office 365 Security & Comliance Center (new: Microsoft Defender Portal, Microsoft Purview Portal and Exchange Admin Center)<br></br>
+https://protection.office.com/<br></br>
 
 Microsoft 365 Direct Administration Links<br></br>
 Azure InTune direct link<br></br>
