@@ -5,6 +5,9 @@ Admin portals
 Developer portal<br></br>
 https://developer.microsoft.com/en-us/microsoft-365/profile<br></br>
 
+Microsoft Solutions Playbook<br></br>
+https://playbook.microsoft.com/<br></br>
+
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
