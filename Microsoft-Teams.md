@@ -27,6 +27,8 @@ curl -Uri https://statics.teams.cdn.office.net/production-windows-x64/enterprise
 Useful weblinks:
 - https://learn.microsoft.com/en-us/microsoftteams/new-teams-desktop-admin
 - https://learn.microsoft.com/en-us/microsoftteams/new-teams-known-issues
+- https://answers.microsoft.com/en-us/msteams/forum/all/new-teams-keeps-crashing-when-receiving-a/2dcffce6-d6f6-4dfd-96e6-ddea834d08b3
+- https://answers.microsoft.com/en-us/msteams/forum/all/microsoft-teams-keeps-freezing/d0ea193f-9153-4c9f-8bce-4e124e3e1dff
 
 Create a MS teams team
 --  
