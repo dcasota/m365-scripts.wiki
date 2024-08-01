@@ -25,4 +25,12 @@ Confirm the quantity information.
 Specify billing information.
 ![image](https://github.com/user-attachments/assets/07d78fcc-c807-4524-aa7d-20197e2c7faa)
 
-That's it. Now you can login on `<yournewdomain>.onmicrosoft.com` and on `<yournewdomain>-admin.sharepoint.com` as well.
+That's it. Accept and agreement and place order.
+
+Now you can login on `<yournewdomain>.onmicrosoft.com` and on `admin.microsoft.com/AdminPortal` as well.
+
+![image](https://github.com/user-attachments/assets/4a070163-d1c7-428f-8b12-fc711db09987)
+
+This is how the first login looks like.  
+![image](https://github.com/user-attachments/assets/61aa2f7e-b59a-451c-be13-138947b6d9aa)
+
