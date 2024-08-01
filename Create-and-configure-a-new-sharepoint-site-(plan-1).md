@@ -25,4 +25,4 @@ Confirm the quantity information.
 Specify billing information.
 ![image](https://github.com/user-attachments/assets/07d78fcc-c807-4524-aa7d-20197e2c7faa)
 
-That's it. Now you can login on <yournewdomain>.onmicrosoft.com and on <yournewdomain>-admin.sharepoint.com as well.
+That's it. Now you can login on `<yournewdomain>.onmicrosoft.com` and on `<yournewdomain>-admin.sharepoint.com` as well.
