@@ -1,5 +1,7 @@
 With the first Sharepoint (Plan 1) setup, it is important to understand, that the default setup does include multiple configuration parts beginning with Azure Active Directory. Configuring the newly created Sharepoint site can be automated using powershell, but you must be aware where to begin with.
 
+# Install Azure Powershell
+
 Open a Terminal(Administrator) console window.
 
 Run the following commands.
@@ -47,7 +49,7 @@ On the settings tab, change the tenant name, e.g. notification language and cont
 The first user account is Global Administrator, but it does not explicitly have the right to administer all Azure subscriptions in this tenant.
 
 
-I haven't found a possibility to change the tenant name neither with Azure powershell nor with Azure CLI.
+# Install Azure CLI
 
 Install Azure CLI.
 ```
@@ -59,4 +61,32 @@ Open an new Powershell 7 window.
 Run `az login --allow-no-subscriptions`.
 
 ![image](https://github.com/user-attachments/assets/f1ba3743-cc43-4a99-9021-d195789eb0ae)
+
+
+# Configure Microsoft Entra Multifactor Authentication
+
+See https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings.
+
+For the first user account, run the following commands.
+```
+Install-module Microsoft.Graph.Identity.Signins
+Connect-MgGraph -Scopes "User.Read.all","UserAuthenticationMethod.Read.All","UserAuthenticationMethod.ReadWrite.All"
+```
+
+You will be asked to install the Microsoft authenticator on your smartphone and to scan the QR code. The user account is then added to Microsoft authenticator.
+
+After that, accept the app registration.
+
+![image](https://github.com/user-attachments/assets/d7fc0394-7c4a-497a-aaf8-09a7a6efebfb)
+
+![image](https://github.com/user-attachments/assets/4741db3a-646d-402d-986a-d7844b8e63b2)
+
+
+You can find the app on the Microsoft Entra admin center (entra.microsoft.com) as well.
+
+![image](https://github.com/user-attachments/assets/621ef9a9-a39a-41d1-8e46-2f4e78e08b89)
+
+
+Good to know: https://learn.microsoft.com/en-us/answers/questions/335570/phoneauthenticationmethod-api-returning-unauthenti?source=docs
+
 
