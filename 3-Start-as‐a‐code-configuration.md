@@ -36,7 +36,7 @@ In comparison, login on `portal.azure.com` with the same user account. Go to Mic
 
 ![image](https://github.com/user-attachments/assets/4f351560-8e5b-4fb8-a514-ce792509bf67)
 
-# Change the tenant name programmatically
+# Change the tenant name
 
 The name of the first user account, is used as tenant name, too.
 
