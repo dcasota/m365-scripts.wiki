@@ -13,8 +13,10 @@ Click on 'Use your benefits'.
 
 Choose which benefit you need to activate. Be aware, as a developer you cannot have multiple subscriptions of the same program. 
 
+Microsoft 365 Developer Program subscription
+-
 
-For example, activate the Microsoft 365 Developer Program subscription.
+As an option, activate the Microsoft 365 Developer Program subscription.
 
 "The Microsoft 365 Developer Program includes a Microsoft 365 E5 developer subscription that you can use to create your own sandbox and develop solutions."
 
