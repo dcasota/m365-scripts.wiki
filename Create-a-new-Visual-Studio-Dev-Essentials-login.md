@@ -12,3 +12,13 @@ Click on 'Use your benefits'.
 ![image](https://github.com/user-attachments/assets/96656f99-9681-4b36-a3c6-3ccc0755be74)
 
 Choose which benefit you need to activate. Be aware, as a developer you cannot have multiple subscriptions of the same program. 
+
+
+For example, activate the Microsoft 365 Developer Program subscription.
+
+"The Microsoft 365 Developer Program includes a Microsoft 365 E5 developer subscription that you can use to create your own sandbox and develop solutions."
+
+After having finished the setup, login to the dashboard.  
+
+<img src="https://github.com/dcasota/m365-scripts/assets/14890243/4ba80a6e-0174-435d-a214-dd8537b43747" alt="image" width="600">  
+
