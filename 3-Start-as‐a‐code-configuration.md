@@ -36,10 +36,27 @@ In comparison, login on `portal.azure.com` with the same user account. Go to Mic
 
 ![image](https://github.com/user-attachments/assets/4f351560-8e5b-4fb8-a514-ce792509bf67)
 
-The name of the first user account, is used as tenant name, too. To change this, run the following command.
+# Change the tenant name programmatically
 
-On the settings tab, the tenant name, notification language and contact information can be changed and configured.
+The name of the first user account, is used as tenant name, too.
+
+On the settings tab, change the tenant name, e.g. notification language and contact information, too, and press save.
 
 ![image](https://github.com/user-attachments/assets/b9741c19-0bfd-428d-afbf-582146c1245e)
 
 The first user account is Global Administrator, but it does not explicitly have the right to administer all Azure subscriptions in this tenant.
+
+
+I haven't found a possibility to change the tenant name neither with Azure powershell nor with Azure CLI.
+
+Install Azure CLI.
+```
+$ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -Uri https://aka.ms/installazurecliwindows -OutFile .\AzureCLI.msi; Start-Process msiexec.exe -Wait -ArgumentList '/I AzureCLI.msi /quiet'; Remove-Item .\AzureCLI.msi
+```
+
+Open an new Powershell 7 window.
+
+Run `az login --allow-no-subscriptions`.
+
+![image](https://github.com/user-attachments/assets/f1ba3743-cc43-4a99-9021-d195789eb0ae)
+
