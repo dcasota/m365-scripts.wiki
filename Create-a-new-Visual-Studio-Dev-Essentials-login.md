@@ -1,4 +1,4 @@
-Goto [Visual Studio Dev Essentials](https://my.visualstudio.com/benefits), and login using the newly created user account from the sharepoint site creation. Click on 'Bestätigen' (Accept).
+Go to [Visual Studio Dev Essentials](https://my.visualstudio.com/benefits), and login using the newly created user account from the sharepoint site creation. Click on 'Bestätigen' (Accept).
 
 ![image](https://github.com/user-attachments/assets/2a44db60-6d25-4234-9dd3-6c35f18d2536)
 
