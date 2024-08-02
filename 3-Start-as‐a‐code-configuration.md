@@ -42,3 +42,4 @@ On the settings tab, the tenant name, notification language and contact informat
 
 ![image](https://github.com/user-attachments/assets/b9741c19-0bfd-428d-afbf-582146c1245e)
 
+The first user account is Global Administrator, but it does not explicitly have the right to administer all Azure subscriptions in this tenant.
