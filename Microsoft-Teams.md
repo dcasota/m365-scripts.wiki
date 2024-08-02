@@ -1,16 +1,4 @@
-M365 collaboration with internal and external teams is a key factor. However, the long-term retrieval of acquired learning content with permanent safeguarding of the retrieval systems, the protection of data and thus also privacy poses proliferation and resource sustainability challenges to the actors.
 
-This wiki describes journey experiences and tecniques automating M365 tenant configurations.
-
-Lab-Environment
--  
-
-- open Azure Active Directory on your Azure subscription account and create a user for administrative purposes.  
-- Setting up a new domain on M365 using that newly created user. For lab purposes I'v started with a [Sharepoint Online (Plan1) subscription](https://www.microsoft.com/en-us/microsoft-365/sharepoint/compare-sharepoint-plans).
-  The admin sites are: 
-      ```https://portal.office.com/adminportal```  
-      ```https://<tenant>-admin.onmicrosoft.com```  
-- To run M365 scripts, I use [VMware Photon OS in a Microsoft Azure virtual machine Standard_B1ms](https://github.com/dcasota/photonos-scripts/wiki/Manage-Microsoft-365-and-SharePoint-Framework-projects-on-Photon-OS).
 
 Install the new MS teams client app
 --
