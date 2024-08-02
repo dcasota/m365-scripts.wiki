@@ -20,6 +20,8 @@ As an option, activate the Microsoft 365 Developer Program subscription.
 
 "The Microsoft 365 Developer Program includes a Microsoft 365 E5 developer subscription that you can use to create your own sandbox and develop solutions."
 
+Be aware, see https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program-faq?source=docs#why-can-t-i-sign-in-to-my-developer-program-dashboard-. _If you sign in with a phone number or *.onmicrosoft.com account, you'll get an error and will need to sign in with a different account._
+
 After having finished the setup, login to the dashboard.  
 
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/4ba80a6e-0174-435d-a214-dd8537b43747" alt="image" width="600">  
