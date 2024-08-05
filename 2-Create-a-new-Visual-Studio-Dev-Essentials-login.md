@@ -15,7 +15,8 @@ Click on tab Subscriptions. Here you can e.g. add an active retail subscription,
 
 ![image](https://github.com/user-attachments/assets/cc937bcc-0c09-4b61-8768-636dd25236ff)
 
-
+If you have a retail key of e.g. Microsoft Visual Studio 2019, download the bits: https://aka.ms/vs/16/release/vs_professional.exe  
+You still need a subscription e.g. to use benefits.
 
 Microsoft 365 Developer Program subscription
 -
