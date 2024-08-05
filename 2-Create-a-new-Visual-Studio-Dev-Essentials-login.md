@@ -7,11 +7,15 @@ Click on the user account in the upper right corner. On https://app.vsaex.visual
 ![image](https://github.com/user-attachments/assets/b853bd6e-72dd-4af0-8c29-30e38ef6eccd)
 
 
-Click on 'Use your benefits'.  
+Click on 'Use your benefits'. Here you can choose which benefit you need to activate. Be aware, as a developer you cannot have multiple subscriptions of the same program. 
 
 ![image](https://github.com/user-attachments/assets/96656f99-9681-4b36-a3c6-3ccc0755be74)
 
-Choose which benefit you need to activate. Be aware, as a developer you cannot have multiple subscriptions of the same program. 
+Click on tab Subscriptions. Here you can e.g. add an active retail subscription, or add an email address which you used to purchase subscriptions.
+
+![image](https://github.com/user-attachments/assets/cc937bcc-0c09-4b61-8768-636dd25236ff)
+
+
 
 Microsoft 365 Developer Program subscription
 -
