@@ -12,6 +12,7 @@ import-module -name Microsoft.Online.SharePoint.PowerShell
 `connect-sposervice` on an account with MFA doiesn't seem to work.
 https://github.com/microsoft/Partner-Center-PowerShell/issues/259
 https://learn.microsoft.com/en-us/answers/questions/1288552/how-to-fix-the-error-aadsts50076-due-to-a-configur
+https://learn.microsoft.com/en-us/sharepoint/troubleshoot/administration/connect-sposervice-error?source=recommendations
 
 ```
 $creds = Get-Credential
