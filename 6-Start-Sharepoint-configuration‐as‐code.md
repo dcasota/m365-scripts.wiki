@@ -13,6 +13,11 @@ import-module -name Microsoft.Online.SharePoint.PowerShell
 https://github.com/microsoft/Partner-Center-PowerShell/issues/259
 https://learn.microsoft.com/en-us/answers/questions/1288552/how-to-fix-the-error-aadsts50076-due-to-a-configur
 
+```
+$creds = Get-Credential
+Connect-SPOService -Credential $creds -Url https://tenant-admin.sharepoint.com -ModernAuth $true -AuthenticationUrl https://login.microsoftonline.com/organizations
+```
+
 SharePointPnPPowerShellOnline 
 -
 
