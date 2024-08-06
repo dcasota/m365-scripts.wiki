@@ -49,8 +49,8 @@ $organizationId=(get-azadorganization).Id
 install-module -name Microsoft.Graph
 Import-Module Microsoft.Graph.Identity.DirectoryManagement
 
-# Accept the api
-connect-MgGraph
+# Accept the api # SCOPE SEEMS NOT SUFFICIENT TO ALLOW A MODIFICATION OF PROPERTIES
+Connect-MgGraph -Scopes "Organization.ReadWrite.All"
 
 # From the parameters, you cannot change the businessPhone.
 $params = @{
