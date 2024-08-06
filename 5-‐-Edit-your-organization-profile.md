@@ -13,7 +13,6 @@ By User Interface in Microsoft 365 Admin Center
 ![image](https://github.com/user-attachments/assets/1895accf-43f2-4e97-97d3-0c696860e70b)
 
 
-
 By Azure Powershell
 -
 1. `connect-azaccount`  
@@ -37,6 +36,8 @@ By Azure Powershell
 There is no `set-azadorganization` or `update-azadorganization` module. An update can be accomplished by using Microsoft Graph.
 
 First, check that you have the right permissions to accomplish an update task, see https://learn.microsoft.com/en-us/graph/api/organization-update?view=graph-rest-1.0&tabs=powershell.
+
+Change permissions e.g. using Microsoft Graph Explorer https://developer.microsoft.com/en-us/graph/graph-explorer.
 
 Here a code snippet which updates the organization object.
 ```
