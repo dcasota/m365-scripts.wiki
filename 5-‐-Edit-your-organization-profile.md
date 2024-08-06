@@ -1,6 +1,6 @@
-Hint: DOES NOT WORK YET.
+The organization profile can be edited by user interface or by Microsoft Graph.
 
-The organization profile can be edited in several ways.
+I haven't found out how to change all parameters. Actually modifying the technical account email address seems to be possible only.
 
 By User Interface in Microsoft 365 Admin Center
 -
@@ -39,20 +39,32 @@ First, check that you have the right permissions to accomplish an update task, s
 
 Change permissions e.g. using Microsoft Graph Explorer https://developer.microsoft.com/en-us/graph/graph-explorer.
 
-Here a code snippet which updates the organization object.
+Here a code snippet which updates the technicalNotificationMail address.
 ```
 install-module -name Az
 connect-azaccount
 
 $organizationId=(get-azadorganization).Id
 
+# Use Microsoft Graph
 install-module -name Microsoft.Graph
 Import-Module Microsoft.Graph.Identity.DirectoryManagement
 
-# Accept the api # SCOPE SEEMS NOT SUFFICIENT TO ALLOW A MODIFICATION OF PROPERTIES
+# Accept the api
 Connect-MgGraph -Scopes "Organization.ReadWrite.All"
 
-# From the parameters, you cannot change the businessPhone.
+# specifiy the parameters
+$params = @{
+technicalNotificationMails = @("tech@yourdomain.com")
+}
+
+# update
+Update-MgOrganization -OrganizationId $organizationId -BodyParameter $params
+```
+
+Updating all the parameters doesn't seem to work. The issue message is that parameters e.g. city, preferredLanguage, etc. are read-only. I haven't found out which permissions are necessary to modify those parameters as well.
+
+```
 $params = @{
 displayName = @("Your Display Name")
 street = @("your Street and Number)
@@ -63,9 +75,4 @@ countryLetterCode = @("CH")
 technicalNotificationMails = @("tech@yourdomain.com")
 preferredLanguage = @("en")
 }
-
-Update-MgOrganization -OrganizationId $organizationId -BodyParameter $params
 ```
-
-
-
