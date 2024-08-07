@@ -767,7 +767,7 @@ The cmdlet example https://learn.microsoft.com/en-us/training/modules/configure-
 ![image](https://github.com/user-attachments/assets/7e56d279-da2a-4318-9ebb-1379d1e2fe84)
 
 
-Turning on auditing, does not work out-of-the-box.
+Turning on auditing, does not work out-of-the-box. I haven't found out, why the issue occurs and how it can be solved.
 ![image](https://github.com/user-attachments/assets/490fa894-db90-4e5f-a825-7c5d23d99604)
 
 
