@@ -1,3 +1,5 @@
+(To be continued)
+
 Microsoft Purview allows automate compliance posture monitoring across multicloud data estate.
 
 In purview.microsoft.com in Compliance Manager>Solutions, actually there are 29 solutions.
