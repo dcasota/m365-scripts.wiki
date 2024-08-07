@@ -762,10 +762,12 @@ Function        Validate-RetentionRuleQuery                        1.0        tm
 Function        Write-AdminAuditLog                                1.0        tmpEXO_ksbssy4a.mvz
 ```
 
-The exercise example https://learn.microsoft.com/en-us/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging works now flawlessly.
+The cmdlet example https://learn.microsoft.com/en-us/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging works now flawlessly.
 
 ![image](https://github.com/user-attachments/assets/7e56d279-da2a-4318-9ebb-1379d1e2fe84)
 
 
+Turning on auditing, does not work out-of-the-box.
+![image](https://github.com/user-attachments/assets/490fa894-db90-4e5f-a825-7c5d23d99604)
 
 
