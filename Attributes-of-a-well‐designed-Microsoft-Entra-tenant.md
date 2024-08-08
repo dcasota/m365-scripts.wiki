@@ -1,5 +1,7 @@
 The following blog entry is from https://learn.microsoft.com/en-us/training/modules/configure-microsoft-365-experience/2-explore-your-microsoft-365-cloud-environment with additional, own information.
 
+For organizations that plan to synchronize identities between their on-premises directory service and Microsoft 365, they must ensure they properly configured their Microsoft Entra ID deployment. See checklist on https://learn.microsoft.com/en-us/training/modules/prepare-synchronization-microsoft-365/2-plan-microsoft-entra-deployment.
+
 Beyond the correct name and location for an organization's tenant, there are other elements that an organization must plan, deploy, and manage. An organization that properly designs and manages these elements ensures that its user experiences with cloud productivity apps—such as Microsoft Teams and Exchange Online—are effective, secure, and performant.
 
 An organization must properly configure and manage the following elements for their Microsoft Entra tenant:
