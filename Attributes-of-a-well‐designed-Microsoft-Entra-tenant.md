@@ -6,6 +6,8 @@ For organizations that plan to synchronize identities between their on-premises 
 - Phase 3: Manage applications
 - Phase 4: Audit privileged identities, complete an access review, and manage user lifecycle
 
+See the Security rapid modernization plan https://learn.microsoft.com/en-us/security/privileged-access-workstations/security-rapid-modernization-plan.
+
 An organization that properly designs and manages these elements ensures that its user experiences with cloud productivity apps—such as Microsoft Teams and Exchange Online—are effective, secure, and performant.
 
 An organization must properly configure and manage the following elements for their Microsoft Entra tenant:
