@@ -21,3 +21,7 @@ For Office 365 e.g. top malware, mail latency report, top senders and recipients
 Todo: How to programmatically configure reports and Microsoft Secure Score recommendation reports.
 
 Todo: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+
+Todo: Implement PIM
+![image](https://github.com/user-attachments/assets/0571f35a-a596-46c4-917b-62ad8764b5a3)
+
