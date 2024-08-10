@@ -129,3 +129,149 @@ See best practices in https://learn.microsoft.com/en-us/training/modules/manage-
 
 
 See https://learn.microsoft.com/en-us/training/modules/manage-roles-groups-microsoft-365/6-assign-admin-roles-users-microsoft-365.
+
+
+Open a new Terminal(Administrator) console window.
+
+```
+Install-Module Microsoft.Graph -force
+Import-Module Microsoft.Graph.Identity.DirectoryManagement
+Connect-MgGraph -Scopes 'User.Read.All', 'RoleManagement.ReadWrite.Directory'
+```
+Select the user to login and accept the scope.
+
+Run the following commands to get the list of directory roles.
+
+```
+PS C:\Users\user> Get-MgDirectoryRole | Format-List
+
+
+DeletedDateTime      :
+Description          : Security Administrator allows ability to read and manage security configuration and reports.
+DisplayName          : Security Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : 194ae4cb-b126-40b2-bd5b-6091b380977d
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Users assigned to this role are added to the local administrators group on Microsoft Entra
+                       joined devices.
+DisplayName          : Azure AD Joined Device Local Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : 9f06204d-73c1-4d4c-880a-6edb90606fd8
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Can manage all aspects of Microsoft Entra ID and Microsoft services that use Microsoft Entra
+                       identities.
+DisplayName          : Global Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : 62e90394-69f5-4237-9190-012177145e10
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Can perform common billing related tasks like updating payment information.
+DisplayName          : Billing Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : b0f54661-2d74-4c50-afa3-1ec803f12efe
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Read audit logs and configure diagnostic settings for events related to custom security
+                       attributes.
+DisplayName          : Attribute Log Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : 5b784334-f94b-471a-a387-e7219fc49ca2
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Can read and manage compliance configuration and reports in Microsoft Entra ID and Microsoft
+                       365.
+DisplayName          : Compliance Administrator
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : 17315797-102d-40b4-93e0-432062caca18
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Can read everything that a Global Administrator can, but not update anything.
+DisplayName          : Global Reader
+Id                   : xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Members              :
+RoleTemplateId       : f2ef992c-3afb-46b9-b7cf-a126ee74c451
+ScopedMembers        :
+AdditionalProperties : {}
+
+PS C:\Users\user>
+```
+
+Example to assign a role to a user account.
+```
+# Step 2 - Check the account
+Get-MgUser -All | Format-List ID, DisplayName, Mail, UserPrincipalName
+
+Id                : dba12422-ac75-486a-a960-cd7cb3f6963f
+DisplayName       : Adele Vance
+Mail              : AdeleV@contoso.com
+UserPrincipalName : AdeleV@contoso.com
+
+# Run the following steps to activate the Helpdesk Administrator role.
+
+# Step 1 - Run the Get-MgDirectoryRoleTemplate command to display the list of templates for all Microsoft Entra roles. Since you plan to activate the Helpdesk Administrator role from the Helpdesk Administrator role template, you must run the command to get the object Id of this role template.
+
+Get-MgDirectoryRoleTemplate -All | Format-List ID, DisplayName
+
+Id          : a2d10e79-df32-47fc-86ef-64d199860810
+DisplayName : Global Administrator
+
+Id          : fe930be7-5e62-47db-91af-98c3a49a38b1
+DisplayName : User Administrator
+
+Id          : 95e79109-95c0-4d8e-aee3-d01accf2d47b
+DisplayName : Helpdesk Administrator
+
+and so on...
+
+# Step 2 - Activate the directory role that's based on the Helpdesk Administrator role template. Copy and paste the object Id of the Helpdesk Administrator role template from the prior command into this New-MgDirectoryRole command.
+
+New-MgDirectoryRole -roleTemplateId '95e79109-95c0-4d8e-aee3-d01accf2d47b'
+
+# Step 3 - Verify the Helpdesk Administrator role now appears in the list of activated roles. When you ran the Get-MgDirectoryRole command in the prior example, only the Global Administrator role appeared. After activating the Helpdesk Administrator role from its template, this role should now appear along with the Global Administrator role.
+
+Get-MgDirectoryRole | Format-List
+
+DeletedDateTime      :
+Description          : Can reset passwords for non-administrators and Helpdesk Administrators.
+DisplayName          : Helpdesk Administrator
+Id                  : 227ec638-37b9-4eb7-a661-2773dcce2b36
+Members              :
+RoleTemplateId      : 95e79109-95c0-4d8e-aee3-d01accf2d47b
+ScopedMembers        :
+AdditionalProperties : {}
+
+DeletedDateTime      :
+Description          : Can manage all aspects of Microsoft Entra ID and Microsoft services that use Microsoft Entra identities.
+DisplayName          : Global Administrator
+Id                  : a2d10e79-df32-47fc-86ef-64d199860810
+Members              :
+RoleTemplateId      : 1f12db9c-dbb3-410d-a893-4c0bc322bf85
+ScopedMembers        :
+AdditionalProperties : {}
+
+# Step4 - assign the Helpdesk administrator role to the user account
+
+$UserObjectId = @{ "@odata.id" = "https://graph.microsoft.com/v1.0/directoryObjects/dba12422-ac75-486a-a960-cd7cb3f6963f" }
+
+New-MgDirectoryRoleMemberByRef -DirectoryRoleId '227ec638-37b9-4eb7-a661-2773dcce2b36' -BodyParameter $UserObjectId
+```
