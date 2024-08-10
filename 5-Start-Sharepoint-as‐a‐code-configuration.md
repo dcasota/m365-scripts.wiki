@@ -63,6 +63,5 @@ Catch{
 ```
 
 
-Reminder : Releases
-
-![image](https://github.com/user-attachments/assets/400b1286-2468-484c-ada1-24ecb69cb578)
+# Various
+See https://learn.microsoft.com/en-us/training/modules/manage-roles-groups-microsoft-365/10-manage-sharepoint-permissions-prevent-oversharing.
