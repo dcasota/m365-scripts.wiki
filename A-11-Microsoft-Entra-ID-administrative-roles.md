@@ -1,5 +1,6 @@
-Microsoft Entra actually has 99 roles.
+Microsoft 365 is a cloud-based platform that offers various services and applications for businesses and organizations. One of the key features of Microsoft 365 is the permission model, which defines how users and groups can access and manage resources within the platform. Administrators can enhance the security, efficiency, and productivity of their Microsoft 365 environment by understanding and applying the permission model. The permission model is based on the concepts of roles, scopes, and assignments, which can be combined and configured in various ways to suit different scenarios and use cases.
 
+Microsoft Entra actually has 99 roles.
 ```
 Nr.  Role                                               Description
 01   Application Administrator                          Can create and manage all aspects of app registrations and enterprise apps.
@@ -102,3 +103,16 @@ Nr.  Role                                               Description
 98   Windows Update Deployment Administrator            Can create and manage all aspects of Windows Update deployments through the Windows Update for Business deployment service.
 99   Yammer Administrator                               Manage all aspects of the Yammer service.
 ```
+
+See https://learn.microsoft.com/en-us/training/modules/manage-roles-groups-microsoft-365/2-examine-roles-microsoft-365-permission-model.
+
+There are different types and categories of roles in Microsoft 365, depending on the scope and level of permissions they grant. The main types of roles are:
+
+Global roles. These roles are the highest-level roles that grant permissions to perform tasks across all Microsoft 365 services and features. There are only a few global roles, such as Global administrator, Global reader, and Power Platform administrator. Global roles are reserved for the most senior and trusted administrators in the organization.
+Service-specific roles. These roles grant permissions to perform tasks in a specific Microsoft 365 service, such as Exchange Online, SharePoint Online, Teams, or OneDrive. There are many service-specific roles, such as Exchange administrator, SharePoint administrator, Teams administrator, or OneDrive administrator. Service-specific roles are typically assigned to administrators who are responsible for managing and configuring a particular service.
+Feature-specific roles. These roles grant permissions to perform tasks in a specific feature or function within a Microsoft 365 service, such as security, compliance, or device management. There are many feature-specific roles, such as Security administrator, Compliance administrator, Device administrator, or Intune administrator. Feature-specific roles are typically assigned to administrators who are responsible for managing and configuring a particular aspect of the Microsoft 365 environment.
+The main categories of roles are:
+
+Administrator roles. These roles grant permissions to perform administrative tasks, such as creating and managing users, devices, licenses, policies, settings, and reports. Administrator roles are typically assigned to administrators who must manage and configure the Microsoft 365 environment.
+Reader roles. These roles grant permissions to view information and reports, but not to make any changes or modifications. Reader roles are typically assigned to administrators who must monitor and audit the Microsoft 365 environment, but not to perform any actions.
+Application roles. These roles grant permissions to access and use certain Microsoft 365 applications, such as Power BI, Power Apps, or Power Automate. Application roles are typically assigned to users who must work with these applications, but not to administer them.
