@@ -126,3 +126,6 @@ See best practices in https://learn.microsoft.com/en-us/training/modules/manage-
 5. Limit the number of Global Administrators to less than five
 6. Use groups for Microsoft Entra role assignments and delegate the role assignment
 7. Use cloud native accounts for Microsoft Entra roles
+
+
+See https://learn.microsoft.com/en-us/training/modules/manage-roles-groups-microsoft-365/6-assign-admin-roles-users-microsoft-365.
