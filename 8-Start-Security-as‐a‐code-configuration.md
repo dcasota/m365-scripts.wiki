@@ -18,3 +18,4 @@ Microsoft Defender include an amount of reports.
 For endpoints e.g. threat protection, device health and compliance, vulnerable devices and web protection.
 For Office 365 e.g. top malware, mail latency report, top senders and recipients, mail flow status summary, spoof detection, compromised users, etc.
 
+Todo: How to programmatically configure reports and Microsoft Secure Score recommendation reports.
