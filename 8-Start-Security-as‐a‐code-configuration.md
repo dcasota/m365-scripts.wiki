@@ -29,3 +29,5 @@ See https://learn.microsoft.com/en-us/training/modules/examine-privileged-identi
 
 Todo: Implement PAM (MS Purview Privileged Access Management)
 users must request just-in-time access to complete elevated and privileged tasks through an approval workflow that is highly scoped and time-bound. This process gives Fabrikam's users just-enough-access to complete the task at hand, without risking exposure of sensitive data or critical configuration settings. By enabling PAM in Microsoft 365, organizations can operate with zero standing privileges. This design provides a layer of defense against vulnerabilities arising because of such standing administrative access.
+
+Todo: Implement Microsoft Entra ID Protection
