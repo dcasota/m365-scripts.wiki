@@ -116,3 +116,13 @@ The main categories of roles are:
 Administrator roles. These roles grant permissions to perform administrative tasks, such as creating and managing users, devices, licenses, policies, settings, and reports. Administrator roles are typically assigned to administrators who must manage and configure the Microsoft 365 environment.
 Reader roles. These roles grant permissions to view information and reports, but not to make any changes or modifications. Reader roles are typically assigned to administrators who must monitor and audit the Microsoft 365 environment, but not to perform any actions.
 Application roles. These roles grant permissions to access and use certain Microsoft 365 applications, such as Power BI, Power Apps, or Power Automate. Application roles are typically assigned to users who must work with these applications, but not to administer them.
+
+
+See best practices in https://learn.microsoft.com/en-us/training/modules/manage-roles-groups-microsoft-365/5-examine-best-practices-administrative-roles
+1. Manage to least privilege
+2. Use Privileged Identity Management to grant just-in-time access
+3. Turn on multifactor authentication for all your administrator accounts
+4. Configure recurring access reviews to revoke unneeded permissions over time
+5. Limit the number of Global Administrators to less than five
+6. Use groups for Microsoft Entra role assignments and delegate the role assignment
+7. Use cloud native accounts for Microsoft Entra roles
