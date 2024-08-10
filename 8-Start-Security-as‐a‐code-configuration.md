@@ -19,3 +19,5 @@ For endpoints e.g. threat protection, device health and compliance, vulnerable d
 For Office 365 e.g. top malware, mail latency report, top senders and recipients, mail flow status summary, spoof detection, compromised users, etc.
 
 Todo: How to programmatically configure reports and Microsoft Secure Score recommendation reports.
+
+Todo: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
