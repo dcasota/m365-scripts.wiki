@@ -23,5 +23,7 @@ Todo: How to programmatically configure reports and Microsoft Secure Score recom
 Todo: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
 
 Todo: Implement PIM
+See https://learn.microsoft.com/en-us/training/modules/examine-privileged-identity-management/3-configure-privileged-identity-management
+
 ![image](https://github.com/user-attachments/assets/0571f35a-a596-46c4-917b-62ad8764b5a3)
 
