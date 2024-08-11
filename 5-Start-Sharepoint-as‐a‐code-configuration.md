@@ -1,5 +1,13 @@
 Configuring Sharepoint using Powershell needs a few modules to install.
 
+To install the new version:
+```
+Uninstall-Module -Name SharePointPnPPowerShellOnline -AllVersions -Force
+Install-Module -Name PnP.PowerShell
+$env:PNPLEGACYMESSAGE='false'
+```
+
+Here a few information about older releases.
 
 Microsoft.Online.SharePoint.PowerShell
 -
