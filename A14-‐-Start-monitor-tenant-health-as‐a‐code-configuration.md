@@ -1,3 +1,11 @@
+Microsoft Adoption Score supports an organization's journey to digital transformation. 
+Microsoft Adoption Score provides metrics, insights, and recommendations in two areas:
+- people experiences
+- technology experiences
+
+See https://learn.microsoft.com/en-us/training/modules/manage-tenant-services-microsoft-365/3-monitor-tenant-health-use-adoption-score .
+
+# Attributes of a well‐designed Microsoft Entra tenant
 The following blog entry is from https://learn.microsoft.com/en-us/training/modules/configure-microsoft-365-experience/2-explore-your-microsoft-365-cloud-environment with additional, own information.
 
 For organizations that plan to synchronize identities between their on-premises directory service and Microsoft 365, they must ensure they properly configured their Microsoft Entra ID deployment. See checklist on https://learn.microsoft.com/en-us/training/modules/prepare-synchronization-microsoft-365/2-plan-microsoft-entra-deployment.
