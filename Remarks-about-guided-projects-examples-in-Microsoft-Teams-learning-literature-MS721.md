@@ -1,0 +1,1 @@
+This weblink has been moved. See the wiki entries https://github.com/dcasota/m365-scripts/wiki.
