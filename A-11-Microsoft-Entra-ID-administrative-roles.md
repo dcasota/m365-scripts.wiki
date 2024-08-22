@@ -2,6 +2,13 @@ Microsoft 365 is a cloud-based platform that offers various services and applica
 
 Microsoft Entra actually has 99 roles.
 ```
+install-module -name Microsoft.Graph.Entra -Scope AllUsers -force -AllowPrerelease
+import-module Microsoft.Graph.Entra
+Connect-MgGraph -Scopes 'User.Read.All', 'RoleManagement.ReadWrite.Directory'
+get-mgdirectoryroleTemplate -All
+```
+
+```
 Nr.  Role                                               Description
 01   Application Administrator                          Can create and manage all aspects of app registrations and enterprise apps.
 02   Application Developer                              Can create application registrations independent of the 'Users can register applications' setting.
