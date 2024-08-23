@@ -31,7 +31,9 @@ After a logout/login you find Teams in the Admin Center listing.
 
 ![image](https://github.com/user-attachments/assets/602ae3eb-c8be-4407-9db2-52b18a2d272c)
 
+Without a license, the issue might occur "Internal calls to PLS Service have failed. We can't find the tenant region for -. Please try again later.", see https://learn.microsoft.com/en-us/answers/questions/1652292/unable-to-login-microsoft-teams-admin-center-and-a.
 
+After the licensing it may take an hour until https://admin.teams.microsoft.com/dashboard is ready for use.
 
 Create a MS teams team
 --  
