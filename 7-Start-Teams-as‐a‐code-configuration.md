@@ -18,6 +18,21 @@ Useful weblinks:
 - https://answers.microsoft.com/en-us/msteams/forum/all/new-teams-keeps-crashing-when-receiving-a/2dcffce6-d6f6-4dfd-96e6-ddea834d08b3
 - https://answers.microsoft.com/en-us/msteams/forum/all/microsoft-teams-keeps-freezing/d0ea193f-9153-4c9f-8bce-4e124e3e1dff
 
+# License
+Since 2023, Teams is separated in Microsoft365. For lab purposes, I activated the Microsoft Teams Introductory Pricing.
+
+![image](https://github.com/user-attachments/assets/2617e1e9-8a1b-4459-9a02-909882e79eb4)
+
+Add a license to one user.
+
+![image](https://github.com/user-attachments/assets/7e8adc3a-c62b-417f-836a-f8ad79265f53)
+
+After a logout/login you find Teams in the Admin Center listing.
+
+![image](https://github.com/user-attachments/assets/602ae3eb-c8be-4407-9db2-52b18a2d272c)
+
+
+
 Create a MS teams team
 --  
   Assuming that your sharepoint site is up and running, now create a MS Teams team.  
