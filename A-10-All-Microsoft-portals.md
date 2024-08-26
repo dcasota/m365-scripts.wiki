@@ -56,6 +56,9 @@ https://intune.microsoft.com/<br></br>
 Azure DevOps<br></br>
 https://dev.azure.com/<br></br>
 
+Microsoft Next Generation Volume Licensing<br></br>
+https://businessaccount.microsoft.com/<br></br>
+
 Useful links
 -
 See https://craigwilson.blog/m365-url-list/
