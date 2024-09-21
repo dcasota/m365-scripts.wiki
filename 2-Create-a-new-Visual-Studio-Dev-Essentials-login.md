@@ -31,3 +31,9 @@ After having finished the setup, login to the dashboard.
 
 <img src="https://github.com/dcasota/m365-scripts/assets/14890243/4ba80a6e-0174-435d-a214-dd8537b43747" alt="image" width="600">  
 
+
+## Trials to setup a M365 homelab
+
+
+![image](https://github.com/user-attachments/assets/25410ed9-bef1-417a-8c32-e629d1c9d0d2)
+
