@@ -57,6 +57,17 @@ On the left side navigation menu, the Power Platform menu is displayed. Here you
 
 ![image](https://github.com/user-attachments/assets/129e52a7-4edc-4e39-806c-debe9a4e23a9)
 
-The docs describe to go to [Power Apps Developer Plan](https://powerapps.microsoft.com/developerplan/) and to select Existing user? Add a dev environment. Now this does not work if you already configured an environment in the past.
+The docs describe to go to [Power Apps Developer Plan](https://powerapps.microsoft.com/developerplan/) and to select Existing user? Add a dev environment. Now this does not work if you already configured an environment in the past, meanwhile the environment has been archived and you want to reactivate the environment.
+
+Go to https://admin.powerplatform.microsoft.com/.
+
+![image](https://github.com/user-attachments/assets/9b32ec43-5a75-4bd8-acc1-11534a869184)
+
+Select your environment, add a dataverse.
+
+![image](https://github.com/user-attachments/assets/816453e7-0629-4537-a854-444a37740f3c)
+
+It takes maybe a few minutes, until the environment shows up as ready.
+
 
 
