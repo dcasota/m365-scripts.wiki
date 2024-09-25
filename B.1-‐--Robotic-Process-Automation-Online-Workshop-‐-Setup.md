@@ -1,11 +1,15 @@
 In September 2024, Microsoft published a free 8 hour virtual workshop called Automation in a Day.   
 It is also published as learning course https://learn.microsoft.com/en-us/training/paths/robotic-process-automation-online-workshop
 
+The goal of the lab is to stage an invoice processing for a virtual company, the Contoso Coffee shop.
+
+![image](https://github.com/user-attachments/assets/eb6ffea4-1e16-466b-a6ac-dcd59f06b0a5)
+
 I left the virtual workshop with more than 45 attendees after 1.5 hours because I wasn't prepared well for accomplishing the course target.
 
-I decided to retry the course myself using the learning course material. This blog entry contains all my notes.
+Later on the day, I decided to retry the course myself using the learning course material. This blog entry contains all my notes.
 
-From a learning perspective, the course is part to prepare for the Microsoft Certified Power Automate RPA Developer Associate exam, see https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations&practice-assessment-type=certification.
+From a learning perspective, the course is also part to prepare for the Microsoft Certified Power Automate RPA Developer Associate exam, see https://learn.microsoft.com/en-us/credentials/certifications/power-automate-rpa-developer-associate/?source=recommendations&practice-assessment-type=certification.
 
 ## Prerequisites
 
@@ -26,6 +30,10 @@ The course outlines following prerequisites:
 ## Local Powerautomate environment
 As a local Power Automate environment, I'm using VMware Workstation 17.5 and a Windows Server 2025 virtual machine.
 
+See https://learn.microsoft.com/en-us/power-automate/desktop-flows/requirements, Windows Server 2025 isn't explicitly 
+
+mentioned, but the server release works flawlessly and supports cloud workflows as well.
+
 VMware Workstation 17.x has had the issue, that it behaves slow on Windows 11.
 Simply fix it, see https://community.broadcom.com/vmware-cloud-foundation/discussion/vmware-17-pro-very-slow-on-windows-11-22h2
 
@@ -37,10 +45,18 @@ Have a look to the Instruction Deck pdf inside of the lab directory. It starts w
 
 ![image](https://github.com/user-attachments/assets/a4dd567c-cb31-4b72-b07f-668b51818596)
 
+## Get Power Apps Developer Plan
 
-The goal of the lab is to stage an invoice processing for a virtual company, the Contoso Coffee shop.
+See https://learn.microsoft.com/en-us/training/modules/install-required-software-online-workshop/developer-plan
 
-![image](https://github.com/user-attachments/assets/eb6ffea4-1e16-466b-a6ac-dcd59f06b0a5)
+After having logged-in to https://make.powerapps.com/environments, usually I change the language to English.
 
+![image](https://github.com/user-attachments/assets/4f0f9018-b8d9-450e-aea4-82a27844b28f)
+
+On the left side navigation menu, the Power Platform menu is displayed. Here you can switch to powerautomate, powerbi, powerpages, copilot studio and powerplatform admin center.
+
+![image](https://github.com/user-attachments/assets/129e52a7-4edc-4e39-806c-debe9a4e23a9)
+
+The docs describe to go to [Power Apps Developer Plan](https://powerapps.microsoft.com/developerplan/) and to select Existing user? Add a dev environment. Now this does not work if you already configured an environment in the past.
 
 
