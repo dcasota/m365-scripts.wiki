@@ -95,5 +95,59 @@ Select 'start trial'. If you already had once a trial, you have the possibility 
 ![image](https://github.com/user-attachments/assets/8f0ac323-fb6e-41dd-a1e6-1deca3c3927a)
 
 
+Next, start 'Power Automate machine runtime'.
 
+![image](https://github.com/user-attachments/assets/91268abb-b751-4f0e-be67-1bc0593d79e2)
+
+
+In the machine settings, select the environment configured before to register.
+
+![image](https://github.com/user-attachments/assets/2735dfe5-955a-4aaa-82fb-fe18ff039e21)
+
+The successful registration is displayed.
+
+![image](https://github.com/user-attachments/assets/4bbe5f13-07a4-4316-a845-f8e244401c5b)
+
+Close the Power Automate machine runtime application.
+
+Be aware. The logged-in user must have the appropriate Environment Maker or desktop Flow Machine Owner role permission to register machines.
+
+Meanwhile in my homelab, I've started the Microsoft Windows Server 2025 Datacenter (Desktop Experience) insider upgrade from OSbuild 26040 to 26280.
+
+From the lab data packages, browse to 'Prerequisite Lab #1 Install Contoso Coffee Shop Invoicing management app'.
+
+![image](https://github.com/user-attachments/assets/0e0b306f-bbb4-4775-ac06-5b1eeb1d9969)
+
+Accordingly to the docs, there should be a .exe and an .msi. In my case, only the .msi has been inside the directory.
+
+I started the .msi setup and clicked through the installer.
+
+![image](https://github.com/user-attachments/assets/ee8cd508-2bec-4de3-89ae-5ff37fb7fca2)
+
+I launched the Contoso Invoicing app from the desktop icon, and pinned it to the taskbar as suggested from the docs.
+
+Next, create a new record in invoicing.
+
+![image](https://github.com/user-attachments/assets/c809c1fe-8816-449a-9188-2d823fd71ab3)
+
+Enter the data. Click on save.
+
+![image](https://github.com/user-attachments/assets/e65fd257-c434-439e-b267-0b16677b3751)
+
+Meanwhile, have alook to your email. If you submitted a request for trial licenses, you might be surprised to get an approval email with your  text in it.
+
+![image](https://github.com/user-attachments/assets/b8f40f0a-8d3d-405c-a8b5-6f99afc8c584)
+
+Approve it. The weblink opens the admin.microsoft.com webportal.
+
+![image](https://github.com/user-attachments/assets/f4265edc-98ec-4859-ba68-ecd227889a58)
+
+This sort of license isn't available in the actual homelab.
+
+![image](https://github.com/user-attachments/assets/21cc01ba-c1fd-4ad1-8e90-1c097e495d78)
+
+
+'Power Automate Per User with Attended RPA Plan' - I haven't found this license type as a trial on the marketplace.
+
+![image](https://github.com/user-attachments/assets/15b99a4b-1701-424c-86f2-888f678f17bc)
 
