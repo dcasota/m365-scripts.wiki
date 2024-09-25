@@ -30,9 +30,7 @@ The course outlines following prerequisites:
 ## Local Powerautomate environment
 As a local Power Automate environment, I'm using VMware Workstation 17.5 and a Windows Server 2025 virtual machine.
 
-See https://learn.microsoft.com/en-us/power-automate/desktop-flows/requirements, Windows Server 2025 isn't explicitly 
-
-mentioned, but the server release works flawlessly and supports cloud workflows as well.
+See https://learn.microsoft.com/en-us/power-automate/desktop-flows/requirements, Windows Server 2025 isn't explicitly mentioned, but the server release works flawlessly and supports cloud workflows as well. The ISO can be obtained on https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver.
 
 VMware Workstation 17.x has had the issue, that it behaves slow on Windows 11.
 Simply fix it, see https://community.broadcom.com/vmware-cloud-foundation/discussion/vmware-17-pro-very-slow-on-windows-11-22h2
@@ -68,6 +66,34 @@ Select your environment, add a dataverse.
 ![image](https://github.com/user-attachments/assets/816453e7-0629-4537-a854-444a37740f3c)
 
 It takes maybe a few minutes, until the environment shows up as ready.
+
+
+Inside the virtual machine, goto https://powerautomate.microsoft.com/ and proceed with a login.
+
+Select my flows > Desktop flows. Click on start a free trial.
+
+![image](https://github.com/user-attachments/assets/459ca526-4aed-46b9-934d-366d55a74dbb)
+
+After that, click on the Install 'Power Automate for Desktop' button.
+
+![image](https://github.com/user-attachments/assets/5c345db7-1551-4c3f-b8f0-bb00c35359b9)
+
+Click through the installer, including the extension installation.
+
+Login.
+
+Next you see the welcome screen, and also - for a short time - the invitation for the free Automation in a day course.
+
+![image](https://github.com/user-attachments/assets/53d64771-10bb-4dbf-98d7-cd6dccbe17db)
+
+Click on 'Go Premium'.
+
+![image](https://github.com/user-attachments/assets/a43dd28c-f7f7-45ea-80cc-0849b7aa9d8e)
+
+Select 'start trial'. If you already had once a trial, you have the possibility to purchase licenses or to submit a request.
+
+![image](https://github.com/user-attachments/assets/8f0ac323-fb6e-41dd-a1e6-1deca3c3927a)
+
 
 
 
