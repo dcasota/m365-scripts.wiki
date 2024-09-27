@@ -166,16 +166,38 @@ On the following docs you'll find an overview what's included in the Power Apps 
 
 ![image](https://github.com/user-attachments/assets/3f27d011-fac8-482b-ac3f-4b44a23174e9)
 
-
 After the registration using the Power Apps Developer registration on https://www.microsoft.com/en-us/power-platform/products/power-apps/?market=ch,
 the admin webportal shows up the 3 trial licenses.
 
 ![image](https://github.com/user-attachments/assets/39233eee-3fe7-4b82-bb39-2c0c3863f572)
+
+Good to know, on this page all Power-related trials are listed: https://www.microsoft.com/en-us/power-platform/try-free
 
 And the admin powerplatform webportal shows up with additional two developer environments.
 
 ![image](https://github.com/user-attachments/assets/ecdf59f1-d7f8-4a99-8b0e-8990a7c1cfad)
 
 
+## Hosted machine environment
 
+The hosted machine setup accordingly to https://learn.microsoft.com/en-us/training/modules/install-required-software-online-workshop/hosted-machine-optional is for unattended desktop flows.
 
+![image](https://github.com/user-attachments/assets/5d6be39e-6422-4435-9c58-d90b01134fb8)
+
+![image](https://github.com/user-attachments/assets/9d49cc20-2fb5-40ea-8a02-614494f98720)
+
+![image](https://github.com/user-attachments/assets/3670f053-8d8e-4827-a184-1bf803693009)
+
+![image](https://github.com/user-attachments/assets/758e29f4-b751-4e42-adc1-34e8f135d0a2)
+
+![image](https://github.com/user-attachments/assets/e01b487c-780a-4b7c-ad4b-25a13b31964c)
+
+Please note that the Intune license is necessary as well.
+
+![image](https://github.com/user-attachments/assets/24dc6306-1f50-4316-9bb0-44a2f8c733f7)
+
+Note: The time needed to provision a hosted machine varies depending on the configuration of the hosted machine. It can take over 30 minutes for the machine to be ready for access.
+
+After the virtual machine has been provisioned, you see the following readiness information.
+
+To access the hosted machine, select open in browser from the menu.
