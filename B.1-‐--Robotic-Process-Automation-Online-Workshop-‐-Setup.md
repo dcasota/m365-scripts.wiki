@@ -172,7 +172,7 @@ the admin webportal shows up the 3 trial licenses.
 
 ![image](https://github.com/user-attachments/assets/39233eee-3fe7-4b82-bb39-2c0c3863f572)
 
-And the admin powerplatform webportal shows upo with two additional environments.
+And the admin powerplatform webportal shows up with two additional environments.
 
 ![image](https://github.com/user-attachments/assets/ecdf59f1-d7f8-4a99-8b0e-8990a7c1cfad)
 
