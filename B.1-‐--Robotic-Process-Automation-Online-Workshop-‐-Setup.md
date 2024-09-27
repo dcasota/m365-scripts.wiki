@@ -151,3 +151,13 @@ This sort of license isn't available in the actual homelab.
 
 ![image](https://github.com/user-attachments/assets/15b99a4b-1701-424c-86f2-888f678f17bc)
 
+
+The Microsoft doc on https://www.microsoft.com/en-us/power-platform/blog/power-automate/use-power-automate-self-assisted-premium-trials-to-run-both-attended-and-unattended-rpa/ is outdated. The trial needed does not exist.
+
+![image](https://github.com/user-attachments/assets/aa10ac00-9105-4d71-b2cf-0ca3eb7cbf8e)
+
+Instead of it, the pricing page shows the following options.
+
+![image](https://github.com/user-attachments/assets/0064fa17-eb2f-4067-bb3b-1b19f8896f67)
+
+
