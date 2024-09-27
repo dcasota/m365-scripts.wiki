@@ -15,7 +15,7 @@ From a learning perspective, the course is also part to prepare for the Microsof
 
 It is to be said that you need a fully functional Microsoft365 homelab. Unfortunately actually Microsoft does not offer a yearly subscription with an all-in-one sku for a full Microsoft365 homelab without the need to activate/cancel a bunch of trials.
 
-Check the readiness of you homelab. Open the webportals which will be needed during the course.
+Check the readiness of your homelab. Open the following webportals as they will be needed during the course.
 - https://admin.microsoft.com/Adminportal
 - https://admin.powerplatform.microsoft.com/environments
 - https://make.powerautomate.com/environments
