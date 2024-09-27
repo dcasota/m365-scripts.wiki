@@ -160,4 +160,22 @@ Instead of it, the pricing page shows the following options.
 
 ![image](https://github.com/user-attachments/assets/0064fa17-eb2f-4067-bb3b-1b19f8896f67)
 
+After some research, I've found out that there is a Power Apps Developer plan.
+
+On the following docs you'll find an overview what's included in the Power Apps Developer plan: https://github.com/MicrosoftDocs/power-platform/blob/main/power-platform/admin/power-automate-licensing/deep-dive-on-specific-license.md
+
+![image](https://github.com/user-attachments/assets/3f27d011-fac8-482b-ac3f-4b44a23174e9)
+
+
+After the registration using the Power Apps Developer registration on https://www.microsoft.com/en-us/power-platform/products/power-apps/?market=ch,
+the admin webportal shows up the 3 trial licenses.
+
+![image](https://github.com/user-attachments/assets/39233eee-3fe7-4b82-bb39-2c0c3863f572)
+
+And the admin powerplatform webportal shows upo with two additional environments.
+
+![image](https://github.com/user-attachments/assets/ecdf59f1-d7f8-4a99-8b0e-8990a7c1cfad)
+
+
+
 
