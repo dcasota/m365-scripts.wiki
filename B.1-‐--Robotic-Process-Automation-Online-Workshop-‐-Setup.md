@@ -25,6 +25,7 @@ The course outlines following prerequisites:
 - Power Automate per user with attended RPA plan trial
 - Power Apps trial
 - Exchange mailbox
+- optional for unattended desktop flows: Intune trial
 - [Files for completing exercises](https://aka.ms/AutomationIADStudent). This also includes optional labs in PDF format.
 
 ## Local Powerautomate environment
@@ -192,7 +193,13 @@ The hosted machine setup accordingly to https://learn.microsoft.com/en-us/traini
 
 ![image](https://github.com/user-attachments/assets/e01b487c-780a-4b7c-ad4b-25a13b31964c)
 
-Please note that the Intune license is necessary as well.
+Please note that the Intune license is necessary as well.  
+
+Accordingly to https://learn.microsoft.com/en-us/mem/intune/fundamentals/free-trial-sign-up navigate to the [Intune set up account page](https://go.microsoft.com/fwlink/?linkid=2019088) and setup your account. For the trial specify the billing account details and payment method.
+
+![image](https://github.com/user-attachments/assets/fb429089-4faf-413f-8fcd-fa168725eab8)
+
+Without the Intune license, you will get an error.
 
 ![image](https://github.com/user-attachments/assets/24dc6306-1f50-4316-9bb0-44a2f8c733f7)
 
@@ -200,4 +207,25 @@ Note: The time needed to provision a hosted machine varies depending on the conf
 
 After the virtual machine has been provisioned, you see the following readiness information.
 
+![image](https://github.com/user-attachments/assets/ce7a1d2d-eec1-4fca-8a5c-db4211bda5f5)
+
 To access the hosted machine, select open in browser from the menu.
+
+![image](https://github.com/user-attachments/assets/c213998a-e77e-4757-8024-a2990eaf407d)
+
+When connecting, the first time you see the In-Session settings information screen.
+
+![image](https://github.com/user-attachments/assets/9e0bed46-8bfb-483e-bfd3-5d60c20e1040)
+
+Login.
+
+The desktop gets prepared.
+
+![image](https://github.com/user-attachments/assets/661151c2-7853-4371-9a21-1cda0da409da)
+
+As we can see, Power Automate already is installed.
+
+![image](https://github.com/user-attachments/assets/d7c16033-1a81-4a0d-a818-99337aae69da)
+
+That's it. The staging of all components has been finished.
+
