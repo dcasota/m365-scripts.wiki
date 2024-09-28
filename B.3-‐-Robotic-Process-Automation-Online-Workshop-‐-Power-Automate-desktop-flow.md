@@ -31,4 +31,33 @@ This is mainly the contents from https://learn.microsoft.com/en-us/training/modu
 ![image](https://github.com/user-attachments/assets/d25bf0e2-eb41-4f0f-a83d-f2fa579d6096)
 
 8. Within the Run application dialog, for the application path parameter, go to and select the location path of the Contoso Invoicing app under Application path. (This action opens the Contoso Invoicing app when you're running your flow). Usually, you can find this parameter under C:\Program Files (x86)\Contoso, Inc\Contoso Invoicing\LegacyInvoicingApp.exe; however, the path might be different on your computer.
+Select the Save button in the lower-right corner of the dialog.
 
+![image](https://github.com/user-attachments/assets/785e0aa7-59b1-4439-b0ba-9d47ae31cecb)
+
+9. Now you have one action in your flow that opens the Contoso Invoicing app. You can select the Run button to quickly test your flow. Minimize the Contoso Invoicing app manually and then select Recorder.
+
+![image](https://github.com/user-attachments/assets/81bacf83-18af-4a1c-80c2-15ec3df79e75)
+
+10. Reopen the Contoso Invoicing app and then select the Record button from the Recorder dialog. In the Contoso Invoicing application, select Invoices from the left menu.
+
+![image](https://github.com/user-attachments/assets/f28d5791-3616-4a71-9a5e-acc1065c257e)
+
+11. Create a new record by selecting the New record icon from the ribbon in the upper left of the screen.
+
+    Use these sample values to complete the recording (you can also use any arbitrary values):
+    ```
+    Date - Current date
+    Account - WingTip Cups
+    Contact - b.friday@wingtipcups.com
+    Amount - 00
+    Status - Invoiced
+    ```
+
+    Select the Save icon from the ribbon in the upper left of the screen to keep your changes.
+
+    Select the Done button at the bottom of the Recorder and then close the Contoso Invoicing app.
+
+![image](https://github.com/user-attachments/assets/c1d56c46-0d52-474c-900a-74a38b53e04e)
+
+12. 
