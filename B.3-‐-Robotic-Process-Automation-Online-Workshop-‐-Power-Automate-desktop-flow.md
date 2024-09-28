@@ -60,4 +60,16 @@ Select the Save button in the lower-right corner of the dialog.
 
 ![image](https://github.com/user-attachments/assets/c1d56c46-0d52-474c-900a-74a38b53e04e)
 
-12. 
+12. Within the Power Automate for desktop app, you can view the recorded script of each step.
+
+![image](https://github.com/user-attachments/assets/06e43d70-9874-4b13-8c93-6df6bc1ac785)
+
+    This sort of UI interaction is very old tecnique. I remember the days of AutoIT, where the same approach of data scraping has been achieved.
+    The cleanup process right after the script creation before stepping ahead is important.
+    For instance, instead of simply starting the application, check if the application is already starting. Also, check in which micro-flow the script step is, by reading the value of a field before entering it. Use a safe-fail approach to make the script more robust.
+
+    For example, the content in https://learn.microsoft.com/en-us/training/modules/create-first-desktop-flow-online-workshop/exercise-create-flow shopws up ten steps. In the script recorded I got 12 steps.
+    
+    Step 1 is the run application, and then, here the steps recorded,
+![image](https://github.com/user-attachments/assets/3185cf5c-fe2e-4716-ab94-884ce9ef7a8f)
+
