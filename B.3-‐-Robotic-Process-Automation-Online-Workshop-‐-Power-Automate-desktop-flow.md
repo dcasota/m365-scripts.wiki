@@ -70,8 +70,22 @@ For instance, instead of simply starting the application, check if the applicati
 Also, check in which micro-flow the script step is, by reading the value of a field before entering it.
 Use a safe-fail approach to make the script more robust.
 
-    For example, the content in https://learn.microsoft.com/en-us/training/modules/create-first-desktop-flow-online-workshop/exercise-create-flow shopws up ten steps. In the script recorded I got 12 steps.
+For example, the content in https://learn.microsoft.com/en-us/training/modules/create-first-desktop-flow-online-workshop/exercise-create-flow shopws up ten steps. In the script recorded I got 12 steps.
     
-    Step 1 is the run application, and then, here the steps recorded,
+Step 1 is the run application, and then, the steps recorded.
+
 ![image](https://github.com/user-attachments/assets/3185cf5c-fe2e-4716-ab94-884ce9ef7a8f)
 
+Select the Save icon in the upper part of the screen to save the desktop flow. 
+
+After having mastered your data, save the flow.
+
+Finish the Power Automate application.
+
+For solution comparison purposes, import the solution as described in https://learn.microsoft.com/en-us/training/modules/use-input-output-online-workshop/exercise-import . The lab zip package contains a reference solution which can be imported.
+
+![image](https://github.com/user-attachments/assets/0eb97ff8-890b-4de5-81cb-985c869246ce)
+
+After the import, click on the solution on the listing.
+
+![image](https://github.com/user-attachments/assets/1daa34a3-db8b-4eae-b051-e9ae4193c8e0)
