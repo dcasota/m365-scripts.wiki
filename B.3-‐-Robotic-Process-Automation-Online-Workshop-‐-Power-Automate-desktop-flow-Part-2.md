@@ -107,4 +107,30 @@ Select the Save button in the lower part of the Set variable dialog.
 
 Set up the steps to use input variable values when you're running the automation. Select step 5: Edit 'TextBox' with 'WingTip Cups', and then on the right, select the ellipsis (...) menu. From the options menu, select Edit.
 
+![image](https://github.com/user-attachments/assets/e10ee49d-d30b-4cb2-a7f3-901a3d9739f2)
 
+In the Populate text field in window dialog, delete the value in the Text to fill-in field.
+
+Select the Account variable (one of the input variables that you previously created) by selecting the {x} icon and then double-clicking to select Account.
+
+![image](https://github.com/user-attachments/assets/78abd918-35cf-441e-a57c-530647c52e5b)
+
+Select Save.
+
+![image](https://github.com/user-attachments/assets/3c487ad4-01d7-4dda-8ff7-375af1e935bb)
+
+Repeat the previous steps to change the value of Text to fill-in in the appropriate steps in the desktop flow.
+
+Use the Contact input variable for the appropriate step.
+
+Use the Amount input variable for the appropriate step.
+
+When you've finished, your actions should resemble the following figure.
+
+![image](https://github.com/user-attachments/assets/823bc09f-8684-47bf-9582-c70266ef6e5f)
+
+Select the Save icon to save all your changes.
+
+Now, you've completed the process of setting up and using inputs and outputs in your desktop flow. In the next modules, you'll use those inputs and outputs to pass data values between cloud flows and desktop flows. Next, you can test your flow by selecting the Run icon in the lower part of your screen and then watch the automation run by using the input variable values (default values).
+
+Close the Power Automate for desktop application.
