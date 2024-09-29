@@ -64,9 +64,11 @@ Select the Save button in the lower-right corner of the dialog.
 
 ![image](https://github.com/user-attachments/assets/06e43d70-9874-4b13-8c93-6df6bc1ac785)
 
-    This sort of UI interaction is very old tecnique. I remember the days of AutoIT, where the same approach of data scraping has been achieved.
-    The cleanup process right after the script creation before stepping ahead is important.
-    For instance, instead of simply starting the application, check if the application is already starting. Also, check in which micro-flow the script step is, by reading the value of a field before entering it. Use a safe-fail approach to make the script more robust.
+This sort of UI interaction is very old tecnique. I remember the days of AutoIT, where the same approach of data scraping has been achieved.
+The cleanup process right after the script creation before stepping ahead is important.
+For instance, instead of simply starting the application, check if the application is already starting.
+Also, check in which micro-flow the script step is, by reading the value of a field before entering it.
+Use a safe-fail approach to make the script more robust.
 
     For example, the content in https://learn.microsoft.com/en-us/training/modules/create-first-desktop-flow-online-workshop/exercise-create-flow shopws up ten steps. In the script recorded I got 12 steps.
     
