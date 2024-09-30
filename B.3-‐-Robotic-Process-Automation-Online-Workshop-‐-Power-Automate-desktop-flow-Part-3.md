@@ -1,5 +1,7 @@
 This is mainly the content from https://learn.microsoft.com/en-us/training/modules/integrate-cloud-flows-online-workshop.
 
+Edited September 30th 2024: This part never worked. I documented the attempts in this blog entry.
+
 First, select Solutions > import solution.
 
 Select Browse. Select the InvoiceprocessingsolutionFirstLast_1_0_0_2.zip solution file located in the resources folder and then select Open. Select Next.
@@ -32,13 +34,21 @@ In the Connection Name box, type My Computer. Select Connect with username and p
 
 Provide your sign-in user and password information.
 
-If you're uncertain of what to enter in the Domain and username field, you can use the Command Prompt window (open Windows Start menu, enter CMD, and then press the Enter key). Enter the whoami command and press the Enter key to locate the domain and username. Fill in the textbox with USERDOMAIN\USERNAME.
+* If you're uncertain of what to enter in the Domain and username field, you can use the Command Prompt window (open Windows Start menu, enter CMD, and then press the Enter key). Enter the whoami command and press the Enter key to locate the domain and username. Fill in the textbox with USERDOMAIN\USERNAME.
 
-If this account isn't a domain account, then use the Set computer command to look for the computer name. Fill in the text with COMPUTERNAME\USERNAME.
+* If this account isn't a domain account, then use the Set computer command to look for the computer name. Fill in the text with COMPUTERNAME\USERNAME.
 
-To make sure that you have the correct sign-in credentials, try signing out of the computer and using the username/password combination to determine if you can successfully sign in to this computer.
+* To make sure that you have the correct sign-in credentials, try signing out of the computer and using the username/password combination to determine if you can successfully sign in to this computer.
 
-The account that you plan to use must have local admin rights on your machine.
+* The account that you plan to use must have local admin rights on your machine.
+
+Remark: I've tested this a couple of times for unattended mode. It didn't work. 
+
+* Inside the hosted machine, I've created a new user account svcaccount as member of the local administratiors group.
+
+* ![image](https://github.com/user-attachments/assets/cdf98a9c-4df9-4a07-bd48-f6079b64ca4c)
+
+* As said, it didn't work. Then, I switched to attended mode using the AzureAD user I've used previously. This worked.
 
 Select Create New.
 
@@ -86,10 +96,51 @@ If there are connection issues, you get the following message.
 
 ![image](https://github.com/user-attachments/assets/9c4f5735-105b-4180-bf30-64deb10ea35f)
 
+I got an application-centric issue, and didn't find the root cause.
+
+![image](https://github.com/user-attachments/assets/20f6277e-1c51-4b14-b06a-f41936407bfc)
+
+I switched to attended run mode.
+
+![image](https://github.com/user-attachments/assets/2c6c9b96-933a-4930-b3f4-ee907c0f8bf3)
 
 After your flow runs successfully, the run detail page will display.
 
+![image](https://github.com/user-attachments/assets/86cae792-69b8-474c-b7a6-35155f491188)
+
+![image](https://github.com/user-attachments/assets/29767f49-10f9-4052-a118-2a71754697a0)
 
 
+Select Solutions and then select the previously created Invoice processing solution First Last. 
 
+After clicking on the solution, select the Add existing drop-down menu at the top of the page. Then select Automation and then Cloud flow. 
+
+![image](https://github.com/user-attachments/assets/4a2ff71f-21e9-4a63-9677-9f589bbc40cd)
+
+The Add existing cloud flows dialogue box pops up. Select the Outside Dataverse tab in the box. Then select the flow Manual trigger desktop flow to enter invoice and finally, select Add. 
+
+![image](https://github.com/user-attachments/assets/71f51c3f-bc2c-4f34-8c2b-cabcbe6ff0a7)
+
+Now the flow is linked to the solution. 
+
+
+Have a look to the exercise 'monitor the list of machines' at https://learn.microsoft.com/en-us/training/modules/integrate-cloud-flows-online-workshop/exercise-monitor-machines.
+
+![image](https://github.com/user-attachments/assets/20e14c0b-43e3-4233-a7f4-6879d46f106f)
+
+Navigate through the tabs and view the information provided.
+
+The Last Runs section provides graphs and tables to get meaningful insights about your desktop flow runs, such as the number of runs, the percentage of errors, and the run mode.
+
+![image](https://github.com/user-attachments/assets/d0dfbe7f-9a2b-424e-af5d-16fb2c8deb19)
+
+The Errors section can be used to identify the most common errors that occur while your flows run. These pivot tables provide information about desktop flows, cloud flows, and machines in which errors occurred, allowing you to view details to identify the source of errors.
+
+By default, this section displays the desktop flow run errors for the last seven days. Optionally, you can select another time period and filter on specific errors.
+
+![image](https://github.com/user-attachments/assets/3c37cd27-d995-4c0a-a894-e73936cd1a23)
+
+The Machines section can be used to monitor your machines and machine groups. These pivot tables provide information about the number of machines, groups, connection status, Power Automate for desktop versions installed on machines, and lists of machines and machine groups.
+
+You can use the Current Runs section to monitor active desktop flow runs. These pivot tables provide information about the number of running and queued desktop flows, and lists with the running and queued desktop flows.
 
