@@ -37,3 +37,4 @@ The issue seems a known issue, see
 - https://community.powerplatform.com/forums/thread/details/?threadid=5a812fec-92d2-4da7-aa98-a13dd4107dd9
 - https://community.powerplatform.com/forums/thread/details/?threadid=3928a2be-cbc1-4d5c-ab0a-ab2c52395605
 
+Unfortunately I haven't found out a way to accomplish the tasks suggested.
