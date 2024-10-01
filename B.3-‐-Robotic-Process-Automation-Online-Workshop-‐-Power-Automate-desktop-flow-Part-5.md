@@ -82,6 +82,104 @@ Navigate to the Excel section in the Actions pane and add the Close Excel action
 
 Select the Save button and then select the Run button to run the workflow. 
 
+Unfortunately this exercise finished with an inner exception issue "Bad Request - Error in query syntax"
+
+![image](https://github.com/user-attachments/assets/c70712de-a7c0-4e1d-86b4-9a06597a64ee)
+
+```
+Microsoft.PowerPlatform.PowerAutomate.Desktop.Actions.SDK.ActionException: Fehler beim Hinzufügen eines Arbeitswarteschlangenelements zur Arbeitswarteschlange
+   bei Microsoft.Flow.RPA.Desktop.Modules.WorkQueues.Actions.EnqueueWorkQueueItemAction.Execute(ActionContext context)
+   bei Microsoft.Flow.RPA.Desktop.Robin.Engine.Execution.ActionRunner.Run(IActionStatement statement, Dictionary`2 inputArguments, Dictionary`2 outputArguments)
+```
+
+I tried it again, but this time inside the lab virtual machine with the English version of Windows Server 2025. It completed successfully.
+
 Close the Power Automate Desktop designer window. 
 
 Navigate to the Power Automate cloud flow portal at make.powerautomate.com and select More and choose Work Queues from the menu. Notice the 30 queued items for the Invoice work queue. 
+
+![image](https://github.com/user-attachments/assets/69c029e1-b5f8-4326-a26f-b106054ca4b1)
+
+Select the Invoice work queue, and notice the list of items, then choose See all to view the full list of items that are queued by the recently run workflow. 
+
+![image](https://github.com/user-attachments/assets/b0cbd088-6f3a-46e7-a27e-7ec1c4c6b8bb)
+
+## Task: Create the Work Queue Item Processor workflow 
+
+Return back to Power Automate Desktop. 
+
+~Select the ellipses for the Enter an Invoice flow created in an earlier lab and select Create a copy from the dropdown list.~  
+Click on Enter an Invoice. Click on Save As. Rename the new flow to: Work Queue Item Processor
+
+![image](https://github.com/user-attachments/assets/9eed57a4-ed87-4fed-9670-dd79a92e323c)
+
+Select the new flow Work Queue Item Processor and select the pencil icon to edit it. 
+
+Navigate to the Work Queues section in the Action pane and select the Process work queue items action. Insert this action after the Run Application step already included in the flow. 
+
+Note : This should be the new action 2 in the workflow. Set Invoices work queue.
+
+![image](https://github.com/user-attachments/assets/124ef163-0925-4060-94a6-0db879909dc2)
+
+In the Actions pane, search for Json and select the Convert JSON to custom object action, making sure to add inside of the newly created Process work queue item loop. 
+
+Select the variable icon {x} to choose the JSON value to convert. From the dropdown list, scroll down and select the expand arrow for WorkQueueItem, then select the .Value option. Click Select to add this to the parameter area.  
+
+![image](https://github.com/user-attachments/assets/8c7112da-27c5-46ce-a1f8-dd241e72f041)
+
+Once added, select Save.
+
+![image](https://github.com/user-attachments/assets/64a80cc7-e8dd-4c7b-8a36-6b3b6f308a6a)
+
+Select the Save button at the top of the window. 
+
+Select the number 4 in the list of actions to add a Breakpoint to the flow. This Breakpoint stops the flow at the action it's added to, and allows users to view the details of the flow at that stage. 
+
+![image](https://github.com/user-attachments/assets/780633f7-b2f6-461c-8834-0a305def931e)
+
+Select the Save and Run buttons at the top of the window. 
+
+Double-click on the JsonAsCustomObject variable from the Flow variables area in the Variables pane to view the output details from the flow that is running. 
+
+![image](https://github.com/user-attachments/assets/e12f223d-aaa6-4581-9f71-2aec4051af5f)
+
+Notice the data that was parsed from the JSON that can now be used as Name/ Value pairs. Select Close to close out of the window. 
+
+![image](https://github.com/user-attachments/assets/deafdded-5f0f-49f4-acc7-5fd5812084a9)
+
+Select the Stop button at the top of the designer window. 
+
+Within the Work Queues section in the Action pane, select the Update work queue item action and drag into the list of actions after the Convert JSON to custom object step inside the for loop. 
+Add the Processing result: Success into the dialog box for Update work queue item and select Save.
+
+![image](https://github.com/user-attachments/assets/89e41abf-a93a-4b15-a293-61a67501db0a)
+
+Select the Save and Run buttons at the top of the window. 
+
+Return to the Power Automate web browser at the Invoice Work Queue previously visited. Refresh the browser tab and select See all. 
+
+Scroll down to the bottom of the list and notice the item that processed during the previous desktop flow run. 
+
+![image](https://github.com/user-attachments/assets/fe7e7ec7-dc9d-4156-920c-5239014f134c)
+
+Return back to the desktop flow designer and select the Stop button at the top of the window. 
+
+Holding down the Ctrl key on your keyboard, select all of the actions from the original Enter an Invoice desktop flow then, drag all of those steps into the Process work queue items loop, between the Convert JSON to custom object and Update work queue item actions. 
+
+![image](https://github.com/user-attachments/assets/d4699e47-1df3-4548-9ba6-c46cea4fbcff)
+
+Edit the three steps that Populate text field in window and remove the previously used Input variable to replace the Text to fill in with a value from the parsed JSON stored in the JsonAsCustomObject variable. 
+
+Use the following to replace the Text to fill in for each action: 
+
+```
+Account Textbox: %JsonAsCustomObject['AccountName']% 
+Contact Textbox: %JsonAsCustomObject['ContactEmail']% 
+Amount Textbox: %JsonAsCustomObject['Amount']% 
+```
+
+![image](https://github.com/user-attachments/assets/181c6137-3f86-4080-9893-5fbc9031e46e)
+
+If there's a Breakpoint on line 16, remove it. Select Save and Run one final time to see all of the work queue items processed by this flow. 
+
+![image](https://github.com/user-attachments/assets/f7ed2b4d-3da9-42a2-baae-6a6ac4e02b24)
