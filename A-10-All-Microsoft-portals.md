@@ -23,6 +23,15 @@ https://entra.microsoft.com/<br></br>
 M365 admin center<br></br>
 https://admin.microsoft.com/<br></br>
 
+Microsoft Power Platform Admin Center<br></br>
+https://admin.powerplatform.microsoft.com/environments<br></br>
+
+Microsoft Power Automate<br></br>
+https://make.powerautomate.com/environments<br></br>
+
+Microsoft PowerBI<br></br>
+https://app.powerbi.com/<br></br>
+
 Microsoft 365 Apps Admin Center<br></br>
 https://config.office.com/<br></br>
 
