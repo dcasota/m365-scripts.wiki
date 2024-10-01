@@ -11,6 +11,9 @@ https://playbook.microsoft.com/<br></br>
 Service Trust Portal<br></br>
 https://servicetrust.microsoft.com/<br></br>
 
+Microsoft Adoption Portal<br></br>
+https://adoption.microsoft.com/<br></br>
+
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
