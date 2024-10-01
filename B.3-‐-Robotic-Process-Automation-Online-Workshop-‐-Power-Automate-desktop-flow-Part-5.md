@@ -183,3 +183,9 @@ Amount Textbox: %JsonAsCustomObject['Amount']%
 If there's a Breakpoint on line 16, remove it. Select Save and Run one final time to see all of the work queue items processed by this flow. 
 
 ![image](https://github.com/user-attachments/assets/f7ed2b4d-3da9-42a2-baae-6a6ac4e02b24)
+
+Return to the Power Automate cloud portal and notice the completed work queue item runs in the Invoice work queue. 
+
+![image](https://github.com/user-attachments/assets/7d767b60-e537-42b5-a81a-795a1aee611a)
+
+
