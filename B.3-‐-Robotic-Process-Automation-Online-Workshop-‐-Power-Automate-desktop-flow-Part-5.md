@@ -189,3 +189,50 @@ Return to the Power Automate cloud portal and notice the completed work queue it
 ![image](https://github.com/user-attachments/assets/7d767b60-e537-42b5-a81a-795a1aee611a)
 
 
+# Exercise - Use an Outlook email to trigger a desktop flow and pass input
+
+This is mainly the content from https://learn.microsoft.com/en-us/training/modules/outlook-flows-online-workshop/exercise-outlook-trigger-flow.
+
+Select Create from the navigation pane and then select Automated cloud flow.
+
+![image](https://github.com/user-attachments/assets/5c7d2f68-60bd-44f8-a395-e3da9c8ebb11)
+
+Enter Use Outlook email to trigger Desktop flow in the Flow name field. Search for and select When a new email arrives (V3) - Office 365 Outlook as the trigger event and then select the Create button.
+
+![image](https://github.com/user-attachments/assets/b440fde1-2d18-46cc-991b-828b9f4d1e14)
+
+In the When a new email arrives (V3) trigger card, I selected change connection.
+
+![image](https://github.com/user-attachments/assets/9fafc93d-895a-45c5-93df-c5ab0149db4e)
+
+Unfortunately, even with a new login attempt, it did not work.
+
+![image](https://github.com/user-attachments/assets/f0e17328-75ca-4349-b366-d52c3734546a)
+
+I canceled the create attempt, and selected the connections panel. All connection entries are displayed as connected.
+
+![image](https://github.com/user-attachments/assets/319b3631-8fea-42d3-adad-23f64a82cfe4)
+
+I deleted all connection entries, logged out, and rebootet the virtual machine.
+
+I logged-in on the virtual machine with an user account which has local administrative privileges.
+
+After having started Microsoft edge, and browsed to make.powerautomate.com, I logged-in using the account I used in the previous attempt.
+
+This information window is new.
+
+![image](https://github.com/user-attachments/assets/ecf9be02-2459-4d28-9cba-d5a68136d79b)
+
+The redirection went to the profile page, so I switched to make.powerautomate.com manually, and logged-in again.
+
+The connection entries panel is empty.
+
+![image](https://github.com/user-attachments/assets/dd606711-d16f-47c0-8cfc-4239c8f84e3a)
+
+Now I restarted the procedure from above to create an automated cloud flow.
+
+Again, right after Create, the connection is displayed as invalid. The creation process automatically added a connection Office 365 Outlook, but that one isn't eligible.
+
+![image](https://github.com/user-attachments/assets/e362e352-24b6-4a83-a5e9-b91c4e53b07b)
+
+Because of this and for the moment with lack of ideas how to fix this, I wasn't able to finish the exercise.
