@@ -1,5 +1,7 @@
 This is mainly the content from https://learn.microsoft.com/en-us/training/modules/integrate-teams-approval-online-workshop.
 
-Go to [Power Automate](https://powerautomate.microsoft.com/) and select the correct environment.
+I could not complete this module, see questions:
+- https://learn.microsoft.com/en-us/answers/questions/2104708/false-positive-code-of-conduct-violation-processin
+- https://learn.microsoft.com/en-us/answers/questions/2104699/issues-with-importing-invoice-processing-solution
+- https://learn.microsoft.com/en-us/answers/questions/2086805/importing-invoiceprocessingsolutionfirstlast-1-0-0
 
-Select Solutions and then select Import solution. Select Browse. Select the InvoiceprocessingsolutionFirstLast_1_0_0_5.zip solution file located in the resources folder and then select Open. Select Next.
