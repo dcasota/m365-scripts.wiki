@@ -71,6 +71,9 @@ https://dev.azure.com/<br></br>
 Microsoft Next Generation Volume Licensing<br></br>
 https://businessaccount.microsoft.com/<br></br>
 
+Azure AI Document Intelligence Studio<br></br>
+https://formrecognizer.appliedai.azure.com/studio<br></br>
+
 Useful links
 -
 See https://craigwilson.blog/m365-url-list/
