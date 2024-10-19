@@ -20,6 +20,9 @@ https://copilot.microsoft.com/<br></br>
 Microsoft Copilot studio<br></br>
 https://copilotstudio.microsoft.com/<br></br>
 
+Azure AI Studio<br></br>
+https://ai.azure.com/<br></br>
+
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
