@@ -14,6 +14,9 @@ https://servicetrust.microsoft.com/<br></br>
 Microsoft Adoption Portal<br></br>
 https://adoption.microsoft.com/<br></br>
 
+Microsoft Copilot<br></br>
+https://copilot.microsoft.com/<br></br>
+
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
