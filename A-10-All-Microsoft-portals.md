@@ -17,6 +17,9 @@ https://adoption.microsoft.com/<br></br>
 Microsoft Copilot<br></br>
 https://copilot.microsoft.com/<br></br>
 
+Microsoft Copilot studio<br></br>
+https://copilotstudio.microsoft.com/<br></br>
+
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
