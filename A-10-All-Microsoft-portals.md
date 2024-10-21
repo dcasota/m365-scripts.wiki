@@ -86,6 +86,9 @@ https://businessaccount.microsoft.com/<br></br>
 Azure AI Document Intelligence Studio<br></br>
 https://formrecognizer.appliedai.azure.com/studio<br></br>
 
+Microsoft partner portal<br></br>
+https://partner.microsoft.com/<br></br>
+
 Useful links
 -
 See https://craigwilson.blog/m365-url-list/
