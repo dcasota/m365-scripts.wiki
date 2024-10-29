@@ -92,6 +92,9 @@ https://formrecognizer.appliedai.azure.com/studio<br></br>
 Microsoft partner portal<br></br>
 https://partner.microsoft.com/<br></br>
 
+Dynamics 365 and Microsoft Power Platform release planner<br></br>
+https://releaseplans.microsoft.com/<br></br>
+
 Useful links
 -
 See https://craigwilson.blog/m365-url-list/
