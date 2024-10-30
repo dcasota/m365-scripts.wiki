@@ -2,6 +2,18 @@ With the first Sharepoint (Plan 1) setup, it is important to understand, that th
 
 # Configure your tool palette
 For as-a-code configuration tasks, a few tools have to be installed on the dev laptop/workstation.
+
+First, I'm using VMware Workstation 17.x on Windows 11. Virtualization Based Security on the laptop has to be disabled to make run nested virtualization.
+
+ - Start group policy (gpedit.msc).  
+   Go to Local Computer Policy > Computer Configuration > Administrative Templates > System  
+   Double Click on Device Guard on the right hand side to open.  
+   Double Click on "Turn On Virtualization Security" to open a new window
+   It would be "Not Configured", Select "Disable" and click "Ok"
+   Close the Group Policy Editor.
+   Restart the system
+- In the VM settings, enable VBS.
+
 A very good description, which tools to install and how to configure, see https://learn.microsoft.com/en-us/training/modules/deploy-manage-container-app-using-azure-container-apps/2-prepare-deployment-tools-resources .
 
 # Install Azure Powershell
