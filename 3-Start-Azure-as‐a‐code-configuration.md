@@ -1,5 +1,9 @@
 With the first Sharepoint (Plan 1) setup, it is important to understand, that the default setup does include multiple configuration parts beginning with Azure Active Directory. Configuring the newly created Sharepoint site can be automated using powershell, but you must be aware where to begin with.
 
+# Configure your tool palette
+For as-a-code configuration tasks, a few tools have to be installed on the dev laptop/workstation.
+A very good description, which tools to install and how to configure, see https://learn.microsoft.com/en-us/training/modules/deploy-manage-container-app-using-azure-container-apps/2-prepare-deployment-tools-resources .
+
 # Install Azure Powershell
 
 Open a Terminal(Administrator) console window.
