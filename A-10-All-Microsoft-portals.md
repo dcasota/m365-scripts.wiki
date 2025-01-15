@@ -14,18 +14,6 @@ https://servicetrust.microsoft.com/<br></br>
 Microsoft Adoption Portal<br></br>
 https://adoption.microsoft.com/<br></br>
 
-Microsoft Copilot<br></br>
-https://copilot.microsoft.com/<br></br>
-
-Microsoft Copilot studio<br></br>
-https://copilotstudio.microsoft.com/<br></br>
-
-Microsoft Copilot for Security<br></br>
-https://securitycopilot.microsoft.com/<br></br>
-
-Azure AI Studio<br></br>
-https://ai.azure.com/<br></br>
-
 Azure Portal<br></br>
 https://portal.azure.com/<br></br>
 
@@ -62,11 +50,20 @@ https://admin.teams.microsoft.com/<br></br>
 Microsoft Teams Rooms Pro<br></br>
 https://portal.rooms.microsoft.com<br></br>
 
-Microsoft Purview<br></br>
-https://purview.microsoft.com/<br></br>
+Microsoft Copilot<br></br>
+https://copilot.microsoft.com/<br></br>
 
-Compliance admin center<br></br>
-https://compliance.microsoft.com/<br></br>
+Microsoft Copilot Studio<br></br>
+https://copilotstudio.microsoft.com/<br></br>
+
+Microsoft Copilot for Security<br></br>
+https://securitycopilot.microsoft.com/<br></br>
+
+Azure AI Studio<br></br>
+https://ai.azure.com/<br></br>
+
+Azure Open AI studio<br></br>
+https://oai.azure.com<br></br>
 
 Microsoft Bitdefender portal<br></br>
 https://security.microsoft.com/<br></br>
@@ -89,11 +86,17 @@ https://businessaccount.microsoft.com/<br></br>
 Azure AI Document Intelligence Studio<br></br>
 https://formrecognizer.appliedai.azure.com/studio<br></br>
 
-Microsoft partner portal<br></br>
-https://partner.microsoft.com/<br></br>
-
 Dynamics 365 and Microsoft Power Platform release planner<br></br>
 https://releaseplans.microsoft.com/<br></br>
+
+Microsoft Purview<br></br>
+https://purview.microsoft.com/<br></br>
+
+Compliance admin center<br></br>
+https://compliance.microsoft.com/<br></br>
+
+Microsoft partner portal<br></br>
+https://partner.microsoft.com/<br></br>
 
 Useful links
 -
