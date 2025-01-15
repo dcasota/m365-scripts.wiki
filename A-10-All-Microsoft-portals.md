@@ -65,6 +65,12 @@ https://ai.azure.com/<br></br>
 Azure Open AI studio<br></br>
 https://oai.azure.com<br></br>
 
+Responsible AI toolbox<br></br>
+https://responsibleaitoolbox.ai<br></br>
+
+Content Safety<br></br>
+https://contentsafety.cognitive.azure.com/<br></br>
+
 Microsoft Bitdefender portal<br></br>
 https://security.microsoft.com/<br></br>
 
