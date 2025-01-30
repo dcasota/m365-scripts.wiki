@@ -27,12 +27,10 @@ Tenantname   xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx Home           {Tenantname.onm
 # connect to MgGraph : I didn't double check which api permissions are effectively necessary wnd which not.
 connect-Mggraph -Scopes 'User.Read.All', 'RoleManagement.ReadWrite.Directory', 'LicenseAssignment.ReadWrite.All','ManagedTenants.ReadWrite.All', 'CrossTenantUserProfileSharing.ReadWrite.All' , 'Policy.ReadWrite.CrossTenantAccess', 'ServicePrincipalEndpoint.ReadWrite.All','IdentityProvider.ReadWrite.All','DelegatedAdminRelationship.ReadWrite.All','AdministrativeUnit.ReadWrite.All'
 
+# This shows if the right permissions were set to access the content if ServicePrincipals so far
 Get-MgServicePrincipal
 
-# remove all enterprise apps
-Get-MgServicePrincipal | ForEach-Object { Remove-MgServicePrincipal -ObjectId $_.Id }
-
-# disable any blocking service principals
+# disable any blocking service principals: DOES NOT WORK. NOT ENOUGH PRIVILEGES
 $ServicePrincipalUpdate =@{ "accountEnabled" = "false" }
 Get-MgServicePrincipal | ForEach-Object { Update-MgServicePrincipal -ServicePrincipalId $_.Id -BodyParameter $ServicePrincipalUpdate }
 
